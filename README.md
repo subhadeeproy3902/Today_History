@@ -213,4 +213,4 @@ The lay [papal protonotary](https://en.wikipedia.org/wiki/Protonotary_apostolic 
 
 <br />
 
-> _Last Updated: 12/4/2026, 1:42:51 PM (in GMT)_
+> _Last Updated: 12/4/2026, 10:06:25 PM (in GMT)_
