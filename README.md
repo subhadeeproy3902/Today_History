@@ -198,4 +198,4 @@ Assassination of [William Longsword](https://en.wikipedia.org/wiki/William_Longs
 
 <br />
 
-> _Last Updated: 12/17/2026, 8:45:02 AM (in GMT)_
+> _Last Updated: 12/17/2026, 7:12:17 PM (in GMT)_
