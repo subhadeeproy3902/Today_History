@@ -1,163 +1,141 @@
 
 # Today's History 📜
 
-19th December 2026
+20th December 2026
 
+
+## Year - 2024
+ A [mass stabbing](https://en.wikipedia.org/wiki/Zagreb_school_stabbing "Zagreb school stabbing") occurs in a primary school in [Zagreb, Croatia](https://en.wikipedia.org/wiki/Zagreb "Zagreb"), in which a 7-year-old pupil is killed and six more are injured by a knife-wielding 19-year-old male.
+
+## Year - 2024
+ Six people are killed and over 200 are injured when an anti-Islam activist [drives a car into a crowd](https://en.wikipedia.org/wiki/2024_Magdeburg_car_attack "2024 Magdeburg car attack") at a Christmas market in [Magdeburg](https://en.wikipedia.org/wiki/Magdeburg "Magdeburg"), Germany.
+
+## Year - 2019
+ The [United States Space Force](https://en.wikipedia.org/wiki/United_States_Space_Force "United States Space Force") becomes the first new branch of the United States Armed Forces since 1947.
 
 ## Year - 2016
- [A vehicular attack](https://en.wikipedia.org/wiki/2016_Berlin_truck_attack "2016 Berlin truck attack") in Berlin, Germany, kills 12 and injures 56 people at a [Christmas market](https://en.wikipedia.org/wiki/Christmas_market "Christmas market").
+ [Aerosucre Flight 157](https://en.wikipedia.org/wiki/Aerosucre_Flight_157 "Aerosucre Flight 157") crashes during takeoff from [Germán Olano Airport](https://en.wikipedia.org/wiki/Germ%C3%A1n_Olano_Airport "Germán Olano Airport") in [Puerto Carreño](https://en.wikipedia.org/wiki/Puerto_Carre%C3%B1o "Puerto Carreño"), Colombia, killing five people.
 
-## Year - 2016
- Russian ambassador to Turkey [Andrei Karlov](https://en.wikipedia.org/wiki/Andrei_Karlov "Andrei Karlov") is [assassinated](https://en.wikipedia.org/wiki/Assassination_of_Andrei_Karlov "Assassination of Andrei Karlov") while at an art exhibition in [Ankara](https://en.wikipedia.org/wiki/Ankara "Ankara"). The assassin, Mevlüt Mert Altıntaş, is shot and killed by a Turkish guard.
+## Year - 2007
+ The <i id="mwAWg">[Portrait of Suzanne Bloch](https://en.wikipedia.org/wiki/Portrait_of_Suzanne_Bloch "Portrait of Suzanne Bloch")</i> (1904), by the Spanish artist [Pablo Picasso](https://en.wikipedia.org/wiki/Pablo_Picasso "Pablo Picasso"), and <i id="mwAWs">O Lavrador de Café</i> by Brazilian modernist painter [Cândido Portinari](https://en.wikipedia.org/wiki/C%C3%A2ndido_Portinari "Cândido Portinari"), are stolen from the [São Paulo Museum of Art](https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_Museum_of_Art "São Paulo Museum of Art") in Brazil. Both will be recovered a few weeks later.
 
-## Year - 2013
- Spacecraft <i id="mwAaA">[Gaia](https://en.wikipedia.org/wiki/Gaia_(spacecraft) "Gaia (spacecraft)")</i> is launched by the [European Space Agency](https://en.wikipedia.org/wiki/European_Space_Agency "European Space Agency").
+## Year - 2007
+ [Elizabeth II](https://en.wikipedia.org/wiki/Elizabeth_II "Elizabeth II") becomes the oldest monarch in the history of the United Kingdom, surpassing [Queen Victoria](https://en.wikipedia.org/wiki/Queen_Victoria "Queen Victoria"), who lived for 81 years and 243 days.
 
-## Year - 2012
- [Park Geun-hye](https://en.wikipedia.org/wiki/Park_Geun-hye "Park Geun-hye") [is elected](https://en.wikipedia.org/wiki/2012_South_Korean_presidential_election "2012 South Korean presidential election") the first female [president of South Korea](https://en.wikipedia.org/wiki/President_of_South_Korea "President of South Korea").
-
-## Year - 2005
- A passenger train from [Sucha Beskidzka](https://en.wikipedia.org/wiki/Sucha_Beskidzka "Sucha Beskidzka") to [Żywiec](https://en.wikipedia.org/wiki/%C5%BBywiec "Żywiec") in [Poland](https://en.wikipedia.org/wiki/Poland "Poland") [loses its brakes](https://en.wikipedia.org/wiki/Runaway_train "Runaway train") while on a steep downhill part of the route. [It is stopped in a controlled collision](https://en.wikipedia.org/wiki/2005_%C5%9Awinna_rail_crash "2005 Świnna rail crash") in [Świnna](https://en.wikipedia.org/wiki/%C5%9Awinna,_Silesian_Voivodeship "Świnna, Silesian Voivodeship") by a train travelling in opposite direction. 2 drivers and 6 passengers are injured.
-
-## Year - 2005
- [Chalk's Ocean Airways Flight 101](https://en.wikipedia.org/wiki/Chalk's_Ocean_Airways_Flight_101 "Chalk's Ocean Airways Flight 101") crashes into the [Government Cut](https://en.wikipedia.org/wiki/Government_Cut "Government Cut") channel immediately after takeoff from [Miami Seaplane Base](https://en.wikipedia.org/wiki/Miami_Seaplane_Base "Miami Seaplane Base"), killing 20.
-
-## Year - 2001
- [Argentine economic crisis](https://en.wikipedia.org/wiki/1998-2002_Argentine_great_depression "1998-2002 Argentine great depression"): [December riots](https://en.wikipedia.org/wiki/December_2001_riots_in_Argentina "December 2001 riots in Argentina"): Riots erupt in [Buenos Aires](https://en.wikipedia.org/wiki/Buenos_Aires "Buenos Aires"), Argentina.
+## Year - 2004
+ A gang of thieves [steal £26.5 million](https://en.wikipedia.org/wiki/Northern_Bank_robbery "Northern Bank robbery") worth of currency from the [Donegall Square](https://en.wikipedia.org/wiki/Donegall_Square "Donegall Square") West headquarters of [Northern Bank](https://en.wikipedia.org/wiki/Northern_Bank "Northern Bank") in [Belfast](https://en.wikipedia.org/wiki/Belfast "Belfast"), Northern Ireland, United Kingdom, one of the largest [bank robberies](https://en.wikipedia.org/wiki/Bank_robbery "Bank robbery") in British history.
 
 ## Year - 1999
- [Space Shuttle <i id="mwAXA">Discovery</i>](https://en.wikipedia.org/wiki/Space_Shuttle_Discovery "Space Shuttle Discovery") is launched on [STS-103](https://en.wikipedia.org/wiki/STS-103 "STS-103"), the third [Hubble Space Telescope](https://en.wikipedia.org/wiki/Hubble_Space_Telescope "Hubble Space Telescope") servicing mission.
-
-## Year - 1998
- President [Bill Clinton](https://en.wikipedia.org/wiki/Bill_Clinton "Bill Clinton") is [impeached](https://en.wikipedia.org/wiki/Impeachment_of_Bill_Clinton "Impeachment of Bill Clinton") by the [United States House of Representatives](https://en.wikipedia.org/wiki/United_States_House_of_Representatives "United States House of Representatives"), becoming the second president of the United States to be [impeached](https://en.wikipedia.org/wiki/Federal_impeachment_in_the_United_States "Federal impeachment in the United States").
-
-## Year - 1997
- [SilkAir Flight 185](https://en.wikipedia.org/wiki/SilkAir_Flight_185 "SilkAir Flight 185") crashes into the [Musi River](https://en.wikipedia.org/wiki/Musi_River_(Indonesia) "Musi River (Indonesia)"), near [Palembang](https://en.wikipedia.org/wiki/Palembang "Palembang") in [Indonesia](https://en.wikipedia.org/wiki/Indonesia "Indonesia"), killing 104.
+ [Macau](https://en.wikipedia.org/wiki/Macau "Macau") is [handed over](https://en.wikipedia.org/wiki/Transfer_of_sovereignty_over_Macau "Transfer of sovereignty over Macau") to [China](https://en.wikipedia.org/wiki/China "China") by [Portugal](https://en.wikipedia.org/wiki/Portugal "Portugal").
 
 ## Year - 1995
- The United States Government restores federal recognition to the [Nottawaseppi Huron Band of Potawatomi](https://en.wikipedia.org/wiki/Nottawaseppi_Huron_Band_of_Potawatomi "Nottawaseppi Huron Band of Potawatomi") Native American tribe.
+ [American Airlines Flight 965](https://en.wikipedia.org/wiki/American_Airlines_Flight_965 "American Airlines Flight 965"), a [Boeing 757](https://en.wikipedia.org/wiki/Boeing_757 "Boeing 757"), crashes into a mountain 50<span typeof="mw:Entity" id="mwAUg"> </span>km north of [Cali](https://en.wikipedia.org/wiki/Cali "Cali"), Colombia, killing 159 of the 163 people on board.
 
-## Year - 1986
- [Mikhail Gorbachev](https://en.wikipedia.org/wiki/Mikhail_Gorbachev "Mikhail Gorbachev"), leader of the [Soviet Union](https://en.wikipedia.org/wiki/Soviet_Union "Soviet Union"), releases [Andrei Sakharov](https://en.wikipedia.org/wiki/Andrei_Sakharov "Andrei Sakharov") and his wife from [exile](https://en.wikipedia.org/wiki/Exile "Exile") in [Gorky](https://en.wikipedia.org/wiki/Nizhny_Novgorod "Nizhny Novgorod").
+## Year - 1991
+ A Missouri court sentences the Palestinian militant Zein Isa and his wife Maria to death for the [honor killing of their daughter Palestina](https://en.wikipedia.org/wiki/Murder_of_Tina_Isa "Murder of Tina Isa").
+
+## Year - 1989
+ The [United States invasion of Panama](https://en.wikipedia.org/wiki/United_States_invasion_of_Panama "United States invasion of Panama") [deposes](https://en.wikipedia.org/wiki/List_of_deposed_politicians "List of deposed politicians") [Manuel Noriega](https://en.wikipedia.org/wiki/Manuel_Noriega "Manuel Noriega").
+
+## Year - 1988
+ [War on drugs](https://en.wikipedia.org/wiki/War_on_drugs "War on drugs"): The [United Nations](https://en.wikipedia.org/wiki/United_Nations "United Nations") agrees upon and promulgates the [United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances](https://en.wikipedia.org/wiki/United_Nations_Convention_Against_Illicit_Traffic_in_Narcotic_Drugs_and_Psychotropic_Substances "United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances"), one of three major drug control treaties currently in force.
+
+## Year - 1987
+ In the worst peacetime sea disaster, the passenger ferry <i id="mwASo">[Doña Paz](https://en.wikipedia.org/wiki/Do%C3%B1a_Paz "Doña Paz")</i> sinks after colliding with the oil tanker [MT <i id="mwAS0">Vector</i>](https://en.wikipedia.org/wiki/MT_Vector "MT Vector") in the [Tablas Strait](https://en.wikipedia.org/wiki/Tablas_Strait "Tablas Strait") of the [Philippines](https://en.wikipedia.org/wiki/Philippines "Philippines"), killing an estimated 4,000 people (1,749 official).
 
 ## Year - 1985
- [Aeroflot Flight 101/435](https://en.wikipedia.org/wiki/Aeroflot_Flight_101/435 "Aeroflot Flight 101/435") is hijacked to China by its first officer.
+ [Pope John Paul II](https://en.wikipedia.org/wiki/Pope_John_Paul_II "Pope John Paul II") announces the creation of [World Youth Day](https://en.wikipedia.org/wiki/World_Youth_Day "World Youth Day").
 
 ## Year - 1984
- The [Sino-British Joint Declaration](https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration "Sino-British Joint Declaration"), stating that China would resume the exercise of sovereignty over Hong Kong and the United Kingdom would restore Hong Kong to China with effect from July 1, 1997, is signed in Beijing by [Deng Xiaoping](https://en.wikipedia.org/wiki/Deng_Xiaoping "Deng Xiaoping") and [Margaret Thatcher](https://en.wikipedia.org/wiki/Margaret_Thatcher "Margaret Thatcher").
+ [Disappearance of Jonelle Matthews](https://en.wikipedia.org/wiki/Disappearance_and_death_of_Jonelle_Matthews "Disappearance and death of Jonelle Matthews") from [Greeley, Colorado](https://en.wikipedia.org/wiki/Greeley,_Colorado "Greeley, Colorado"). Her remains were discovered on July 23, 2019, located about <span about="#mwt70" typeof="mw:Transclusion" id="mwARU" data-mw='{"parts":[{"template":{"target":{"wt":"convert","href":"./Template:Convert"},"params":{"1":{"wt":"15"},"2":{"wt":"mi"},"abbr":{"wt":"on"},"order":{"wt":"flip"}},"i":0}}]}'>24</span><span typeof="mw:Entity" about="#mwt70"> </span><span about="#mwt70">km (15</span><span typeof="mw:Entity" about="#mwt70"> </span><span about="#mwt70">mi)</span> southeast of Jonelle's home. The cause of death "was a gunshot wound to the head."
 
-## Year - 1983
- The original [FIFA World Cup](https://en.wikipedia.org/wiki/FIFA_World_Cup "FIFA World Cup") trophy, the [Jules Rimet Trophy](https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy#Jules_Rimet_Trophy "FIFA World Cup Trophy"), is stolen from the headquarters of the [Brazilian Football Confederation](https://en.wikipedia.org/wiki/Brazilian_Football_Confederation "Brazilian Football Confederation") in [Rio de Janeiro](https://en.wikipedia.org/wiki/Rio_de_Janeiro "Rio de Janeiro"), Brazil.
-
-## Year - 1981
- Sixteen lives are lost when the [Penlee lifeboat](https://en.wikipedia.org/wiki/Penlee_lifeboat_disaster "Penlee lifeboat disaster") goes to the aid of the stricken coaster Union Star in heavy seas.
+## Year - 1984
+ The [Summit Tunnel fire](https://en.wikipedia.org/wiki/Summit_Tunnel_fire "Summit Tunnel fire"), one of the largest transportation tunnel fires in history, burns after a [freight train](https://en.wikipedia.org/wiki/Freight_rail_transport "Freight rail transport") carrying over one million liters of [gasoline](https://en.wikipedia.org/wiki/Gasoline "Gasoline") derails near the town of [Todmorden](https://en.wikipedia.org/wiki/Todmorden "Todmorden"), England, in the [Pennines](https://en.wikipedia.org/wiki/Pennines "Pennines").
 
 ## Year - 1977
- The <span about="#mwt74" typeof="mw:Transclusion" id="mwAS4" data-mw='{"parts":[{"template":{"target":{"wt":"M","href":"./Template:M"},"params":{"1":{"wt":"s"}},"i":0}}]}'>M</span><sub about="#mwt74">s</sub><link rel="mw:PageProp/Category" href="./Category:Articles_using_MS_magnitude_scale" about="#mwt74" id="mwAS8"> 5.8 [Bob-Tangol earthquake](https://en.wikipedia.org/wiki/1977_Bob-Tangol_earthquake "1977 Bob-Tangol earthquake") strikes Kerman Province in Iran, destroying villages and killing 665 people.
+ With the approval of the [State Council](https://en.wikipedia.org/wiki/State_Council_of_China "State Council of China"), [China](https://en.wikipedia.org/wiki/China "China")'s two largest newspapers, the <i id="mwAQA">[People's Daily](https://en.wikipedia.org/wiki/People's_Daily "People's Daily")</i> and the <i id="mwAQI">[Guangming Daily](https://en.wikipedia.org/wiki/Guangming_Daily "Guangming Daily")</i>, publish in full for the first time the [Second Chinese Character Simplification Scheme](https://en.wikipedia.org/wiki/Second_round_of_simplified_Chinese_characters "Second round of simplified Chinese characters").
 
-## Year - 1974
- [Nelson Rockefeller](https://en.wikipedia.org/wiki/Nelson_Rockefeller "Nelson Rockefeller") is sworn in as [Vice President of the United States](https://en.wikipedia.org/wiki/Vice_President_of_the_United_States "Vice President of the United States") under President [Gerald Ford](https://en.wikipedia.org/wiki/Gerald_Ford "Gerald Ford") under the provisions of the [Twenty-fifth Amendment to the United States Constitution](https://en.wikipedia.org/wiki/Twenty-fifth_Amendment_to_the_United_States_Constitution "Twenty-fifth Amendment to the United States Constitution").
+## Year - 1973
+ [Assassination of Luis Carrero Blanco](https://en.wikipedia.org/wiki/Assassination_of_Luis_Carrero_Blanco "Assassination of Luis Carrero Blanco"): A [car bomb](https://en.wikipedia.org/wiki/Car_bomb "Car bomb") planted by [ETA](https://en.wikipedia.org/wiki/ETA_(separatist_group) "ETA (separatist group)") in [Madrid](https://en.wikipedia.org/wiki/Madrid "Madrid") kills three people, including the [Prime Minister of Spain](https://en.wikipedia.org/wiki/Prime_Minister_of_Spain "Prime Minister of Spain"), Admiral [Luis Carrero Blanco](https://en.wikipedia.org/wiki/Luis_Carrero_Blanco "Luis Carrero Blanco").
 
-## Year - 1972
- [Apollo program](https://en.wikipedia.org/wiki/Apollo_program "Apollo program"): The last crewed lunar flight, [Apollo 17](https://en.wikipedia.org/wiki/Apollo_17 "Apollo 17"), carrying [Eugene Cernan](https://en.wikipedia.org/wiki/Eugene_Cernan "Eugene Cernan"), [Ronald Evans](https://en.wikipedia.org/wiki/Ronald_Evans_(astronaut) "Ronald Evans (astronaut)"), and [Harrison Schmitt](https://en.wikipedia.org/wiki/Harrison_Schmitt "Harrison Schmitt"), returns to [Earth](https://en.wikipedia.org/wiki/Earth "Earth").
+## Year - 1970
+ [Koza riot](https://en.wikipedia.org/wiki/Koza_riot "Koza riot"): After a series of hit-and-runs and other vehicular incidents involving [American](https://en.wikipedia.org/wiki/United_States "United States") service personnel, roughly 5,000 [Okinawans](https://en.wikipedia.org/wiki/Ryukyuan_people "Ryukyuan people") take to the streets, clashing with American law enforcement in protest against the [U.S. occupation of Okinawa](https://en.wikipedia.org/wiki/United_States_Civil_Administration_of_the_Ryukyu_Islands "United States Civil Administration of the Ryukyu Islands").
 
-## Year - 1967
- [Harold Holt](https://en.wikipedia.org/wiki/Harold_Holt "Harold Holt"), the [Prime Minister of Australia](https://en.wikipedia.org/wiki/Prime_Minister_of_Australia "Prime Minister of Australia"), is [officially presumed dead](https://en.wikipedia.org/wiki/Declared_death_in_absentia "Declared death in absentia").
+## Year - 1968
+ The [Zodiac Killer](https://en.wikipedia.org/wiki/Zodiac_Killer "Zodiac Killer") murders his first two officially confirmed victims, David Arthur Faraday and Betty Lou Jensen, on Lake Herman Road in [Benicia, California](https://en.wikipedia.org/wiki/Benicia,_California "Benicia, California"), United States.
 
-## Year - 1961
- India [annexes](https://en.wikipedia.org/wiki/Annexation_of_Goa "Annexation of Goa") [Daman and Diu](https://en.wikipedia.org/wiki/Daman_and_Diu "Daman and Diu"), part of [Portuguese India](https://en.wikipedia.org/wiki/Portuguese_India "Portuguese India").
+## Year - 1960
+ [Vietnam War](https://en.wikipedia.org/wiki/Vietnam_War "Vietnam War"): The [National Liberation Front of South Vietnam](https://en.wikipedia.org/wiki/Viet_Cong "Viet Cong"), popularly known as the Viet Cong, is formally established in Tân Lập village, present day [Tây Ninh province](https://en.wikipedia.org/wiki/T%C3%A2y_Ninh_province "Tây Ninh province").
 
-## Year - 1956
- Irish-born physician [John Bodkin Adams](https://en.wikipedia.org/wiki/John_Bodkin_Adams "John Bodkin Adams") is arrested in connection with the suspicious deaths of more than 160 patients. Eventually he is convicted only of minor charges.
+## Year - 1957
+ The initial production version of the [Boeing 707](https://en.wikipedia.org/wiki/Boeing_707 "Boeing 707") makes its first flight.
+
+## Year - 1955
+ [Cardiff](https://en.wikipedia.org/wiki/Cardiff "Cardiff") is proclaimed the capital city of [Wales](https://en.wikipedia.org/wiki/Wales "Wales"), United Kingdom.
+
+## Year - 1952
+ A [United States Air Force](https://en.wikipedia.org/wiki/United_States_Air_Force "United States Air Force") [C-124](https://en.wikipedia.org/wiki/Douglas_C-124_Globemaster_II "Douglas C-124 Globemaster II") [crashes](https://en.wikipedia.org/wiki/1952_Moses_Lake_C-124_crash "1952 Moses Lake C-124 crash") and burns in [Moses Lake, Washington](https://en.wikipedia.org/wiki/Moses_Lake,_Washington "Moses Lake, Washington"), killing 87 of the 115 people on board.
+
+## Year - 1951
+ The [EBR-1](https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I "Experimental Breeder Reactor I") in [Arco, Idaho](https://en.wikipedia.org/wiki/Arco,_Idaho "Arco, Idaho") becomes the first [nuclear power plant](https://en.wikipedia.org/wiki/Nuclear_power "Nuclear power") to generate electricity. The electricity powered four light bulbs.
+
+## Year - 1948
+ [Indonesian National Revolution](https://en.wikipedia.org/wiki/Indonesian_National_Revolution "Indonesian National Revolution"): The Dutch military [captures Yogyakarta](https://en.wikipedia.org/wiki/Operation_Kraai "Operation Kraai"), the temporary capital of the newly formed Republic of Indonesia.
 
 ## Year - 1946
- Start of the [First Indochina War](https://en.wikipedia.org/wiki/First_Indochina_War "First Indochina War").
+ [An earthquake in Nankaidō, Japan](https://en.wikipedia.org/wiki/1946_Nankai_earthquake "1946 Nankai earthquake") causes a tsunami which kills at least one thousand people and destroys 36,000 homes.
 
-## Year - 1945
- [John Amery](https://en.wikipedia.org/wiki/John_Amery "John Amery"), British [Fascist](https://en.wikipedia.org/wiki/Fascism "Fascism"), is executed at the age of 33 by the British Government for treason.
+## Year - 1946
+ <i id="mwoA">[It's a Wonderful Life](https://en.wikipedia.org/wiki/It's_a_Wonderful_Life "It's a Wonderful Life")</i> premieres at the [Globe Theatre](https://en.wikipedia.org/wiki/Globe_Theatre_(Broadway,_New_York_City) "Globe Theatre (Broadway, New York City)") in [New York](https://en.wikipedia.org/wiki/New_York_City "New York City") to mixed reviews. <a href="https://web.archive.org/web/20130119035038/http://www.eeweems.com/capra/_wonderful_life.html" class="external text"><span typeof="mw:Nowiki" id="mwpQ">[1]</span></a>
+
+## Year - 1942
+ World War II: [Japanese air forces](https://en.wikipedia.org/wiki/Imperial_Japanese_Army_Air_Service "Imperial Japanese Army Air Service") bomb [Calcutta](https://en.wikipedia.org/wiki/Kolkata "Kolkata"), [India](https://en.wikipedia.org/wiki/British_Raj "British Raj").
 
 ## Year - 1941
- World War II: [Limpet mines](https://en.wikipedia.org/wiki/Limpet_mine "Limpet mine") placed by [Italian](https://en.wikipedia.org/wiki/Italian_Navy "Italian Navy") divers heavily damage [HMS<span typeof="mw:Entity"> </span><i>Valiant</i>](https://en.wikipedia.org/wiki/HMS_Valiant_(1914) "HMS Valiant (1914)") and [HMS<span typeof="mw:Entity"> </span><i>Queen Elizabeth</i>](https://en.wikipedia.org/wiki/HMS_Queen_Elizabeth_(1913) "HMS Queen Elizabeth (1913)") in [Alexandria harbour](https://en.wikipedia.org/wiki/Raid_on_Alexandria_(1941) "Raid on Alexandria (1941)").
-
-## Year - 1941
- [World War II](https://en.wikipedia.org/wiki/World_War_II "World War II"): [Adolf Hitler](https://en.wikipedia.org/wiki/Adolf_Hitler "Adolf Hitler") appoints himself as head of the <i id="mw-Q">[Oberkommando des Heeres](https://en.wikipedia.org/wiki/Oberkommando_des_Heeres "Oberkommando des Heeres")</i>.
+ [World War II](https://en.wikipedia.org/wiki/World_War_II "World War II"): First battle of the [American Volunteer Group](https://en.wikipedia.org/wiki/American_Volunteer_Group "American Volunteer Group"), better known as the "[Flying Tigers](https://en.wikipedia.org/wiki/Flying_Tigers "Flying Tigers")", in [Kunming](https://en.wikipedia.org/wiki/Kunming "Kunming"), China.
 
 ## Year - 1940
- [Risto Ryti](https://en.wikipedia.org/wiki/Risto_Ryti "Risto Ryti"), the [Prime Minister of Finland](https://en.wikipedia.org/wiki/Prime_Minister_of_Finland "Prime Minister of Finland"), is elected [President of the Republic of Finland](https://en.wikipedia.org/wiki/President_of_the_Republic_of_Finland "President of the Republic of Finland") in a [presidential election](https://en.wikipedia.org/wiki/1940_Finnish_presidential_election "1940 Finnish presidential election"), which is exceptionally held by the [1937 electoral college](https://en.wikipedia.org/wiki/1937_Finnish_presidential_election "1937 Finnish presidential election").
-
-## Year - 1932
- [BBC World Service](https://en.wikipedia.org/wiki/BBC_World_Service "BBC World Service") begins broadcasting as the BBC Empire Service.
-
-## Year - 1929
- The [Indian National Congress](https://en.wikipedia.org/wiki/Indian_National_Congress "Indian National Congress") promulgates the [Purna Swaraj](https://en.wikipedia.org/wiki/Purna_Swaraj "Purna Swaraj") (the Declaration of the Independence of India).
-
-## Year - 1927
- Three Indian revolutionaries, [Ram Prasad Bismil](https://en.wikipedia.org/wiki/Ram_Prasad_Bismil "Ram Prasad Bismil"), [Roshan Singh](https://en.wikipedia.org/wiki/Roshan_Singh "Roshan Singh") and [Ashfaqulla Khan](https://en.wikipedia.org/wiki/Ashfaqulla_Khan "Ashfaqulla Khan"), are executed by the [British Raj](https://en.wikipedia.org/wiki/British_Raj "British Raj") for participation in the [Kakori conspiracy](https://en.wikipedia.org/wiki/Kakori_conspiracy "Kakori conspiracy").
+ <i id="mwiQ">[Captain America Comics](https://en.wikipedia.org/wiki/Captain_America_Comics "Captain America Comics")</i> #1, containing the first appearance of the superhero [Captain America](https://en.wikipedia.org/wiki/Captain_America "Captain America"), is published.
 
 ## Year - 1924
- German serial killer [Fritz Haarmann](https://en.wikipedia.org/wiki/Fritz_Haarmann "Fritz Haarmann") is sentenced to death for a series of murders.
+ [Adolf Hitler](https://en.wikipedia.org/wiki/Adolf_Hitler "Adolf Hitler") is released from [Landsberg Prison](https://en.wikipedia.org/wiki/Landsberg_Prison "Landsberg Prison").
 
-## Year - 1924
- The last [Rolls-Royce Silver Ghost](https://en.wikipedia.org/wiki/Rolls-Royce_Silver_Ghost "Rolls-Royce Silver Ghost") is sold in London, England.
+## Year - 1917
+ [Cheka](https://en.wikipedia.org/wiki/Cheka "Cheka"), the first [Soviet](https://en.wikipedia.org/wiki/Soviet_Union "Soviet Union") secret police force, is founded.
 
-## Year - 1920
- [King Constantine I](https://en.wikipedia.org/wiki/Constantine_I_of_Greece "Constantine I of Greece") is restored as [King of the Hellenes](https://en.wikipedia.org/wiki/Kingdom_of_Greece_(Gl%C3%BCcksburg) "Kingdom of Greece (Glücksburg)") after the death of his son [Alexander of Greece](https://en.wikipedia.org/wiki/Alexander_of_Greece "Alexander of Greece") and a [plebiscite](https://en.wikipedia.org/wiki/Referendum "Referendum").
+## Year - 1915
+ [World War I](https://en.wikipedia.org/wiki/World_War_I "World War I"): The last Australian troops are evacuated from [Gallipoli](https://en.wikipedia.org/wiki/Gallipoli_Campaign "Gallipoli Campaign").
 
-## Year - 1912
- William Van Schaick, captain of the [steamship](https://en.wikipedia.org/wiki/Steamboat "Steamboat") [<i>General Slocum</i>](https://en.wikipedia.org/wiki/PS_General_Slocum "PS General Slocum") which caught fire and killed over one thousand people, is pardoned by U.S. President [William Howard Taft](https://en.wikipedia.org/wiki/William_Howard_Taft "William Howard Taft") after <style data-mw-deduplicate="TemplateStyles:r1154941027" typeof="mw:Extension/templatestyles mw:Transclusion" about="#mwt63" id="mwvg" data-mw='{"name":"templatestyles","attrs":{"src":"Fraction/styles.css"},"parts":[{"template":{"target":{"wt":"frac","href":"./Template:Frac"},"params":{"1":{"wt":"3"},"2":{"wt":"1"},"3":{"wt":"2"}},"i":0}}]}'>.mw-parser-output .frac{white-space:nowrap}.mw-parser-output .frac .num,.mw-parser-output .frac .den{font-size:80%;line-height:0;vertical-align:super}.mw-parser-output .frac .den{vertical-align:sub}.mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}</style>
-<span class="frac" about="#mwt63" id="mwvw">3<span class="sr-only">+</span><span class="num">1</span><span typeof="mw:Entity">⁄</span><span class="den">2</span></span> years in [Sing Sing](https://en.wikipedia.org/wiki/Sing_Sing "Sing Sing") prison.
+## Year - 1860
+ [South Carolina](https://en.wikipedia.org/wiki/South_Carolina "South Carolina") becomes the first state to attempt to [secede](https://en.wikipedia.org/wiki/Secession "Secession") from the United States with the [South Carolina Declaration of Secession](https://en.wikipedia.org/wiki/South_Carolina_Declaration_of_Secession "South Carolina Declaration of Secession").
 
-## Year - 1907
- Two hundred thirty-nine coal miners die in the [Darr Mine Disaster](https://en.wikipedia.org/wiki/Darr_Mine_disaster "Darr Mine disaster") in [Jacobs Creek, Pennsylvania](https://en.wikipedia.org/wiki/Jacobs_Creek_(Pennsylvania) "Jacobs Creek (Pennsylvania)").
+## Year - 1848
+ [French presidential election](https://en.wikipedia.org/wiki/1848_French_presidential_election "1848 French presidential election"): Having won the popular vote in a landslide, [Louis Napoleon Bonaparte](https://en.wikipedia.org/wiki/Napoleon_III "Napoleon III") is inaugurated in the chamber of the [National Assembly](https://en.wikipedia.org/wiki/Palais_Bourbon "Palais Bourbon") as the first (and only) president of the [French Second Republic](https://en.wikipedia.org/wiki/French_Second_Republic "French Second Republic").
 
-## Year - 1900
- French parliament votes amnesty for all involved in scandalous army treason trial known as [Dreyfus affair](https://en.wikipedia.org/wiki/Dreyfus_affair "Dreyfus affair").
+## Year - 1832
+ [HMS <i id="mwVA">Clio</i>](https://en.wikipedia.org/wiki/HMS_Clio_(1807) "HMS Clio (1807)") under the command of Captain Onslow arrives at [Port Egmont](https://en.wikipedia.org/wiki/Port_Egmont "Port Egmont") under orders to [take possession](https://en.wikipedia.org/wiki/Reassertion_of_British_sovereignty_over_the_Falkland_Islands_(1833) "Reassertion of British sovereignty over the Falkland Islands (1833)") of the [Falkland Islands](https://en.wikipedia.org/wiki/Falkland_Islands "Falkland Islands").
 
-## Year - 1900
- [Hopetoun Blunder](https://en.wikipedia.org/wiki/Hopetoun_Blunder "Hopetoun Blunder"): The first [Governor-General of Australia](https://en.wikipedia.org/wiki/Governor-General_of_Australia "Governor-General of Australia") [John Hope, 7th Earl of Hopetoun](https://en.wikipedia.org/wiki/John_Hope,_7th_Earl_of_Hopetoun "John Hope, 7th Earl of Hopetoun"), appoints Sir [William Lyne](https://en.wikipedia.org/wiki/William_Lyne "William Lyne") premier of the new state of [New South Wales](https://en.wikipedia.org/wiki/New_South_Wales "New South Wales"), but he is unable to persuade other colonial politicians to join his government and is forced to resign.
+## Year - 1808
+ [Peninsular War](https://en.wikipedia.org/wiki/Peninsular_War "Peninsular War"): The [Siege of Zaragoza](https://en.wikipedia.org/wiki/Second_Siege_of_Zaragoza "Second Siege of Zaragoza") begins.
 
-## Year - 1828
- [Vice President of the United States](https://en.wikipedia.org/wiki/Vice_President_of_the_United_States "Vice President of the United States") [John C. Calhoun](https://en.wikipedia.org/wiki/John_C._Calhoun "John C. Calhoun") sparks the [Nullification Crisis](https://en.wikipedia.org/wiki/Nullification_Crisis "Nullification Crisis") when he anonymously publishes the <i id="mwlw">[South Carolina Exposition and Protest](https://en.wikipedia.org/wiki/South_Carolina_Exposition_and_Protest "South Carolina Exposition and Protest")</i>, protesting the [Tariff of 1828](https://en.wikipedia.org/wiki/Tariff_of_1828 "Tariff of 1828").
+## Year - 1803
+ The [Louisiana Purchase](https://en.wikipedia.org/wiki/Louisiana_Purchase "Louisiana Purchase") is completed at a ceremony in [New Orleans](https://en.wikipedia.org/wiki/New_Orleans "New Orleans").
 
-## Year - 1796
- [French Revolutionary Wars](https://en.wikipedia.org/wiki/French_Revolutionary_Wars "French Revolutionary Wars"): Two British frigates under Commodore [Horatio Nelson](https://en.wikipedia.org/wiki/Horatio_Nelson,_1st_Viscount_Nelson "Horatio Nelson, 1st Viscount Nelson") and two Spanish frigates under Commodore Don Jacobo Stuart [engage in battle](https://en.wikipedia.org/wiki/Action_of_19_December_1796 "Action of 19 December 1796") off the coast of [Murcia](https://en.wikipedia.org/wiki/Murcia "Murcia").
+## Year - 1334
+ [Cardinal](https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church) "Cardinal (Catholic Church)") Jacques Fournier, a [Cistercian](https://en.wikipedia.org/wiki/Cistercians "Cistercians") monk, is elected [Pope Benedict XII](https://en.wikipedia.org/wiki/Pope_Benedict_XII "Pope Benedict XII").
 
-## Year - 1793
- [War of the First Coalition](https://en.wikipedia.org/wiki/War_of_the_First_Coalition "War of the First Coalition"): The [Siege of Toulon](https://en.wikipedia.org/wiki/Siege_of_Toulon "Siege of Toulon") ends when [Napoleon](https://en.wikipedia.org/wiki/Napoleon "Napoleon")'s French artillery forces the British to abandon the city, securing southern France from invasion.
+## Year - 1192
+ [Richard I of England](https://en.wikipedia.org/wiki/Richard_I_of_England "Richard I of England") is captured and imprisoned by [Leopold V](https://en.wikipedia.org/wiki/Leopold_V,_Duke_of_Austria "Leopold V, Duke of Austria") of Austria on his way home to England after the [Third Crusade](https://en.wikipedia.org/wiki/Third_Crusade "Third Crusade").
 
-## Year - 1783
- [William Pitt the Younger](https://en.wikipedia.org/wiki/William_Pitt_the_Younger "William Pitt the Younger") becomes the youngest [Prime Minister of the United Kingdom](https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom "Prime Minister of the United Kingdom") at 24.
+## Year - 1046
+ [Emperor Henry III](https://en.wikipedia.org/wiki/Emperor_Henry_III "Emperor Henry III") convenes the [synod of Sutri](https://en.wikipedia.org/wiki/Synod_of_Sutri "Synod of Sutri") to mediate between different claimants to the papacy.
 
-## Year - 1777
- [American Revolutionary War](https://en.wikipedia.org/wiki/American_Revolutionary_War "American Revolutionary War"): [George Washington](https://en.wikipedia.org/wiki/George_Washington "George Washington")'s [Continental Army](https://en.wikipedia.org/wiki/Continental_Army "Continental Army") goes into winter quarters at [Valley Forge, Pennsylvania](https://en.wikipedia.org/wiki/Valley_Forge "Valley Forge").
+## Year - 944
+[Byzantine Emperor](https://en.wikipedia.org/wiki/Byzantine_Emperor "Byzantine Emperor") [Romanos I Lekapenos](https://en.wikipedia.org/wiki/Romanos_I_Lekapenos "Romanos I Lekapenos") is arrested by two of his sons, forced to abdicate and to live as a monk for the rest of his life.
 
-## Year - 1776
- [Thomas Paine](https://en.wikipedia.org/wiki/Thomas_Paine "Thomas Paine") publishes one of a series of pamphlets in <i id="mwYQ">[The Pennsylvania Journal](https://en.wikipedia.org/wiki/The_Pennsylvania_Journal "The Pennsylvania Journal")</i> entitled "[The American Crisis](https://en.wikipedia.org/wiki/The_American_Crisis "The American Crisis")".
-
-## Year - 1688
- [Glorious Revolution](https://en.wikipedia.org/wiki/Glorious_Revolution "Glorious Revolution"): Williamite forces defeat Jacobites at [Battle of Reading](https://en.wikipedia.org/wiki/Battle_of_Reading_(1688) "Battle of Reading (1688)"), forcing [James II](https://en.wikipedia.org/wiki/James_II_of_England "James II of England") to flee England.
-
-## Year - 1675
- The [Great Swamp Fight](https://en.wikipedia.org/wiki/Great_Swamp_Fight "Great Swamp Fight"), a pivotal battle in [King Philip's War](https://en.wikipedia.org/wiki/King_Philip's_War "King Philip's War"), gives the English settlers a bitterly won victory.
-
-## Year - 1606
- The ships [<i>Susan Constant</i>](https://en.wikipedia.org/wiki/Susan_Constant "Susan Constant"), [<i>Godspeed</i>](https://en.wikipedia.org/wiki/Godspeed_(ship) "Godspeed (ship)"), and [<i>Discovery</i>](https://en.wikipedia.org/wiki/Discovery_(1602_ship) "Discovery (1602 ship)") depart England carrying settlers who founded, at [Jamestown, Virginia](https://en.wikipedia.org/wiki/Jamestown,_Virginia "Jamestown, Virginia"), the first of the [thirteen colonies](https://en.wikipedia.org/wiki/Thirteen_Colonies "Thirteen Colonies") that became the United States.
-
-## Year - 1562
- The [Battle of Dreux](https://en.wikipedia.org/wiki/Battle_of_Dreux "Battle of Dreux") takes place during the [French Wars of Religion](https://en.wikipedia.org/wiki/French_Wars_of_Religion "French Wars of Religion").
-
-## Year - 1490
- [Anne, Duchess of Brittany](https://en.wikipedia.org/wiki/Anne_of_Brittany "Anne of Brittany"), is married to [Maximilian I, Holy Roman Emperor](https://en.wikipedia.org/wiki/Maximilian_I,_Holy_Roman_Emperor "Maximilian I, Holy Roman Emperor") by [proxy](https://en.wikipedia.org/wiki/Proxy_marriage "Proxy marriage").
-
-## Year - 1187
- [Pope Clement III](https://en.wikipedia.org/wiki/Pope_Clement_III "Pope Clement III") is elected.
-
-## Year - 1154
- [Henry II of England](https://en.wikipedia.org/wiki/Henry_II_of_England "Henry II of England") is crowned at [Westminster Abbey](https://en.wikipedia.org/wiki/Westminster_Abbey "Westminster Abbey").
-
-## Year - 653
-[Pope Martin I](https://en.wikipedia.org/wiki/Pope_Martin_I "Pope Martin I"), having been abducted by Byzantine authorities from Rome for his opposition to [Monothelitism](https://en.wikipedia.org/wiki/Monothelitism "Monothelitism"), is tried in [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople").
+## Year - 69
+D 69 - [Antonius Primus](https://en.wikipedia.org/wiki/Antonius_Primus "Antonius Primus") enters [Rome](https://en.wikipedia.org/wiki/Rome "Rome") to claim the title of [Emperor](https://en.wikipedia.org/wiki/Roman_emperor "Roman emperor") for [Nero](https://en.wikipedia.org/wiki/Nero "Nero")'s former general [Vespasian](https://en.wikipedia.org/wiki/Vespasian "Vespasian").
 
 <br />
 
-> _Last Updated: 12/19/2026, 6:40:54 PM (in GMT)_
+> _Last Updated: 12/20/2026, 8:38:31 AM (in GMT)_
