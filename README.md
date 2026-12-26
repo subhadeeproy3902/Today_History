@@ -1,219 +1,165 @@
 
 # Today's History 📜
 
-25th December 2026
+26th December 2026
 
 
-## Year - 2024
- [Azerbaijan Airlines Flight 8243](https://en.wikipedia.org/wiki/Azerbaijan_Airlines_Flight_8243 "Azerbaijan Airlines Flight 8243") crashes in [Aktau](https://en.wikipedia.org/wiki/Aktau "Aktau"), Kazakhstan, killing 38 of its occupants.
+## Year - 2025
+ [Israel](https://en.wikipedia.org/wiki/Israel "Israel") [recognises](https://en.wikipedia.org/wiki/Israel-Somaliland_relations "Israel-Somaliland relations") [Somaliland](https://en.wikipedia.org/wiki/Somaliland "Somaliland") as an independent state, becoming the first country to do so.
 
 ## Year - 2021
- The [James Webb Space Telescope](https://en.wikipedia.org/wiki/James_Webb_Space_Telescope "James Webb Space Telescope") is [launched](https://en.wikipedia.org/wiki/Ariane_flight_VA256 "Ariane flight VA256").
+ [Three people are killed](https://en.wikipedia.org/wiki/2021_Garland_shooting "2021 Garland shooting") when a 14-year-old opens fire on civilians at a [Texaco](https://en.wikipedia.org/wiki/Texaco "Texaco") convenience store in Garland, Texas.
 
-## Year - 2020
- An [explosion in Nashville, Tennessee](https://en.wikipedia.org/wiki/2020_Nashville_bombing "2020 Nashville bombing"), occurs, leaving three civilians in the hospital.
+## Year - 2015
+ [A violent EF-4 tornado](https://en.wikipedia.org/wiki/2015_Garland_tornado "2015 Garland tornado") hits [Garland, Texas](https://en.wikipedia.org/wiki/Garland,_Texas "Garland, Texas"), killing nine and injuring almost 500 others.
 
-## Year - 2019
- Twenty people are killed and thousands are left homeless by [Typhoon Phanfone](https://en.wikipedia.org/wiki/Typhoon_Phanfone_(2019) "Typhoon Phanfone (2019)") in the [Philippines](https://en.wikipedia.org/wiki/Philippines "Philippines").
-
-## Year - 2016
- A [Russian Defence Ministry](https://en.wikipedia.org/wiki/Ministry_of_Defence_(Russia) "Ministry of Defence (Russia)") [Tupolev Tu-154](https://en.wikipedia.org/wiki/Tupolev_Tu-154 "Tupolev Tu-154") carrying members of the [Alexandrov Ensemble](https://en.wikipedia.org/wiki/Alexandrov_Ensemble "Alexandrov Ensemble") [crashes](https://en.wikipedia.org/wiki/2016_Russian_Defence_Ministry_Tupolev_Tu-154_crash "2016 Russian Defence Ministry Tupolev Tu-154 crash") into the [Black Sea](https://en.wikipedia.org/wiki/Black_Sea "Black Sea") shortly after takeoff, killing all 92 people on board.
+## Year - 2013
+ An [Irkut-Avia](https://en.wikipedia.org/wiki/Yakovlev_Corporation "Yakovlev Corporation") [Antonov An-12](https://en.wikipedia.org/wiki/Antonov_An-12 "Antonov An-12") [crashes](https://en.wikipedia.org/wiki/2013_Irkut-Avia_An-12_crash "2013 Irkut-Avia An-12 crash") on approach to [Irkutsk Northwest Airport](https://en.wikipedia.org/wiki/Irkutsk_Northwest_Airport "Irkutsk Northwest Airport"), killing all nine people on board.
 
 ## Year - 2012
- [Air Bagan Flight 011](https://en.wikipedia.org/wiki/Air_Bagan_Flight_011 "Air Bagan Flight 011"), a [Fokker 100](https://en.wikipedia.org/wiki/Fokker_100 "Fokker 100"), crashes on approach to [Heho Airport](https://en.wikipedia.org/wiki/Heho_Airport "Heho Airport") in [Heho](https://en.wikipedia.org/wiki/Heho "Heho"), Myanmar, killing two people.
+ China [opens](https://en.wikipedia.org/wiki/High-speed_rail_in_China "High-speed rail in China") the [world's longest](https://en.wikipedia.org/wiki/List_of_high-speed_railway_lines "List of high-speed railway lines") high-speed [rail route](https://en.wikipedia.org/wiki/Beijing-Guangzhou-Shenzhen-Hong_Kong_High-Speed_Railway "Beijing-Guangzhou-Shenzhen-Hong Kong High-Speed Railway"), which links [Beijing](https://en.wikipedia.org/wiki/Beijing "Beijing") and [Guangzhou](https://en.wikipedia.org/wiki/Guangzhou "Guangzhou").
 
-## Year - 2012
- An [Antonov An-72](https://en.wikipedia.org/wiki/Antonov_An-72 "Antonov An-72") plane [crashes](https://en.wikipedia.org/wiki/2012_Kazakhstan_Antonov_An-72_crash "2012 Kazakhstan Antonov An-72 crash") close to the city of [Shymkent](https://en.wikipedia.org/wiki/Shymkent "Shymkent"), killing 27 people.
-
-## Year - 2007
- A [Siberian tiger](https://en.wikipedia.org/wiki/Siberian_tiger "Siberian tiger") named [Tatania](https://en.wikipedia.org/wiki/San_Francisco_Zoo_tiger_attacks "San Francisco Zoo tiger attacks") escapes her exhibit at the [San Francisco Zoo](https://en.wikipedia.org/wiki/San_Francisco_Zoo "San Francisco Zoo") and attacks three people, killing one and injuring two more.
+## Year - 2006
+ [Two earthquakes in Hengchun, Taiwan](https://en.wikipedia.org/wiki/2006_Hengchun_earthquakes "2006 Hengchun earthquakes") measuring 7.0 and 6.9 on the [moment magnitude scale](https://en.wikipedia.org/wiki/Moment_magnitude_scale "Moment magnitude scale") kill two and disrupt telecommunications across [Asia](https://en.wikipedia.org/wiki/Asia "Asia").
 
 ## Year - 2004
- The [<i id="mwAnU">Cassini</i> orbiter](https://en.wikipedia.org/wiki/Cassini_Orbiter "Cassini Orbiter") releases [<i id="mwAnc">Huygens</i> probe](https://en.wikipedia.org/wiki/Huygens_(spacecraft) "Huygens (spacecraft)") which successfully landed on [Saturn](https://en.wikipedia.org/wiki/Saturn "Saturn")'s moon [Titan](https://en.wikipedia.org/wiki/Titan_(moon) "Titan (moon)") on January 14, 2005.
+ [Orange Revolution](https://en.wikipedia.org/wiki/Orange_Revolution "Orange Revolution"): The final [run-off election](https://en.wikipedia.org/wiki/2004_Ukrainian_presidential_election "2004 Ukrainian presidential election") in Ukraine is held under heavy international scrutiny.
+
+## Year - 2004
+ The 9.1-9.3 <span about="#mwt102" typeof="mw:Transclusion" id="mwAZ0" data-mw='{"parts":[{"template":{"target":{"wt":"M","href":"./Template:M"},"params":{"1":{"wt":"w"}},"i":0}}]}'>M</span><sub about="#mwt102">w</sub><link rel="mw:PageProp/Category" href="./Category:Articles_using_Mw_magnitude_scale" about="#mwt102" id="mwAZ4"> [Indian Ocean earthquake](https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami "2004 Indian Ocean earthquake and tsunami") shakes northern [Sumatra](https://en.wikipedia.org/wiki/Sumatra "Sumatra") with a maximum [Mercalli intensity](https://en.wikipedia.org/wiki/Mercalli_intensity_scale "Mercalli intensity scale") of IX (<i id="mwAaI">Violent</i>). One of the largest observed [tsunamis](https://en.wikipedia.org/wiki/Tsunami "Tsunami"), it affected coastal and partially mainland areas of [Thailand](https://en.wikipedia.org/wiki/Thailand "Thailand"), [India](https://en.wikipedia.org/wiki/India "India"), [Sri Lanka](https://en.wikipedia.org/wiki/Sri_Lanka "Sri Lanka"), the [Maldives](https://en.wikipedia.org/wiki/Maldives "Maldives"), [Malaysia](https://en.wikipedia.org/wiki/Malaysia "Malaysia"), [Myanmar](https://en.wikipedia.org/wiki/Myanmar "Myanmar"), [Bangladesh](https://en.wikipedia.org/wiki/Bangladesh "Bangladesh"), and [Indonesia](https://en.wikipedia.org/wiki/Indonesia "Indonesia"); death toll is estimated at 227,898.
 
 ## Year - 2003
- The ill-fated <i id="mwAmk">[Beagle 2](https://en.wikipedia.org/wiki/Beagle_2 "Beagle 2")</i> probe, released from the [Mars Express](https://en.wikipedia.org/wiki/Mars_Express "Mars Express") spacecraft on [December 19](https://en.wikipedia.org/wiki/December_19 "December 19"), stops transmitting shortly before its scheduled landing.
-
-## Year - 2003
- [UTA Flight 141](https://en.wikipedia.org/wiki/UTA_Flight_141 "UTA Flight 141"), a [Boeing 727-223](https://en.wikipedia.org/wiki/Boeing_727 "Boeing 727"), crashes at the [Cotonou Airport](https://en.wikipedia.org/wiki/Cotonou_Airport "Cotonou Airport") in [Benin](https://en.wikipedia.org/wiki/Benin "Benin"), killing 141 people.
+ The 6.6 <span about="#mwt101" typeof="mw:Transclusion" id="mwAZQ" data-mw='{"parts":[{"template":{"target":{"wt":"M","href":"./Template:M"},"params":{"1":{"wt":"w"}},"i":0}}]}'>M</span><sub about="#mwt101">w</sub><link rel="mw:PageProp/Category" href="./Category:Articles_using_Mw_magnitude_scale" about="#mwt101" id="mwAZU"> [Bam earthquake](https://en.wikipedia.org/wiki/2003_Bam_earthquake "2003 Bam earthquake") shakes southeastern [Iran](https://en.wikipedia.org/wiki/Iran "Iran") with a maximum [Mercalli intensity](https://en.wikipedia.org/wiki/Mercalli_intensity_scale "Mercalli intensity scale") of IX (<i id="mwAZk">Violent</i>), leaving more than 26,000 dead and 30,000 injured.
 
 ## Year - 1999
- [Cubana de Aviación Flight 310](https://en.wikipedia.org/wiki/Cubana_de_Aviaci%C3%B3n_Flight_310 "Cubana de Aviación Flight 310"), a [Yakovlev Yak-42](https://en.wikipedia.org/wiki/Yakovlev_Yak-42 "Yakovlev Yak-42"), crashes near [Bejuma](https://en.wikipedia.org/wiki/Bejuma "Bejuma"), [Carabobo State](https://en.wikipedia.org/wiki/Carabobo_State "Carabobo State"), Venezuela, killing 22 people.
+ The storm [Lothar](https://en.wikipedia.org/wiki/Cyclone_Lothar "Cyclone Lothar") sweeps across Central Europe, killing 137 and causing US$1.3 billion in damage.
 
-## Year - 1996
- The body of American child beauty queen [JonBenét Ramsey was found](https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey "Killing of JonBenét Ramsey") in her family's [Boulder, Colorado](https://en.wikipedia.org/wiki/Boulder,_Colorado "Boulder, Colorado"), home. Her murder remains unsolved.
+## Year - 1998
+ [Iraq](https://en.wikipedia.org/wiki/Ba'athist_Iraq "Ba'athist Iraq") announces its intention to fire upon U.S. and British warplanes that patrol the northern and southern [no-fly zones](https://en.wikipedia.org/wiki/Iraqi_no-fly_zones "Iraqi no-fly zones").
+
+## Year - 1994
+ Four [Armed Islamic Group](https://en.wikipedia.org/wiki/Armed_Islamic_Group_of_Algeria "Armed Islamic Group of Algeria") [hijackers](https://en.wikipedia.org/wiki/Aircraft_hijacking "Aircraft hijacking") seize control of [Air France Flight 8969](https://en.wikipedia.org/wiki/Air_France_Flight_8969 "Air France Flight 8969"). When the plane lands at [Marseille](https://en.wikipedia.org/wiki/Marseille "Marseille"), a [French Gendarmerie](https://en.wikipedia.org/wiki/National_Gendarmerie "National Gendarmerie") assault team boards the aircraft and kills the hijackers.
+
+## Year - 1993
+ [Kuban Airlines Flight 5719](https://en.wikipedia.org/wiki/Kuban_Airlines_Flight_5719 "Kuban Airlines Flight 5719") crashes during a go-around at [Gyumri Shirak International Airport](https://en.wikipedia.org/wiki/Gyumri_Shirak_International_Airport "Gyumri Shirak International Airport"), killing 35 of the 36 people on board.
 
 ## Year - 1991
- [Mikhail Gorbachev](https://en.wikipedia.org/wiki/Mikhail_Gorbachev "Mikhail Gorbachev") resigns as [President of the Soviet Union](https://en.wikipedia.org/wiki/President_of_the_Soviet_Union "President of the Soviet Union") (the union itself is [dissolved](https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union "Dissolution of the Soviet Union") the next day). Ukraine's [referendum](https://en.wikipedia.org/wiki/1991_Ukrainian_independence_referendum "1991 Ukrainian independence referendum") is finalized and Ukraine officially leaves the Soviet Union.
+ The [Supreme Soviet of the Soviet Union](https://en.wikipedia.org/wiki/Supreme_Soviet_of_the_Soviet_Union "Supreme Soviet of the Soviet Union") meets and formally [dissolves the Soviet Union](https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union "Dissolution of the Soviet Union"), ending the [Cold War](https://en.wikipedia.org/wiki/Cold_War "Cold War").
 
 ## Year - 1989
- [Romanian Revolution](https://en.wikipedia.org/wiki/Romanian_Revolution "Romanian Revolution"): Deposed [President of Romania](https://en.wikipedia.org/wiki/President_of_Romania "President of Romania") [Nicolae Ceaușescu](https://en.wikipedia.org/wiki/Nicolae_Ceau%C8%99escu "Nicolae Ceaușescu") and his wife, [Elena](https://en.wikipedia.org/wiki/Elena_Ceau%C8%99escu "Elena Ceaușescu"), are condemned to death and executed after a [summary trial](https://en.wikipedia.org/wiki/Trial_of_Nicolae_and_Elena_Ceau%C8%99escu "Trial of Nicolae and Elena Ceaușescu").
+ [United Express Flight 2415](https://en.wikipedia.org/wiki/United_Express_Flight_2415 "United Express Flight 2415") crashes on approach to the [Tri-Cities Airport](https://en.wikipedia.org/wiki/Tri-Cities_Airport_(Washington) "Tri-Cities Airport (Washington)") in [Pasco, Washington](https://en.wikipedia.org/wiki/Pasco,_Washington "Pasco, Washington"), killing all six people on board.
 
-## Year - 1986
- [Iraqi Airways Flight 163](https://en.wikipedia.org/wiki/Iraqi_Airways_Flight_163 "Iraqi Airways Flight 163"), a [Boeing 737-270C](https://en.wikipedia.org/wiki/Boeing_737 "Boeing 737"), is hijacked and crashes in [Arar, Saudi Arabia](https://en.wikipedia.org/wiki/Arar,_Saudi_Arabia "Arar, Saudi Arabia"), killing 63 people.
+## Year - 1980
+ Witnesses report the first of several sightings of [unexplained lights](https://en.wikipedia.org/wiki/Rendlesham_Forest_incident "Rendlesham Forest incident") near [RAF Woodbridge](https://en.wikipedia.org/wiki/RAF_Woodbridge "RAF Woodbridge"), in [Rendlesham Forest](https://en.wikipedia.org/wiki/Rendlesham_Forest "Rendlesham Forest"), [Suffolk](https://en.wikipedia.org/wiki/Suffolk "Suffolk"), England, United Kingdom, an incident called "Britain's [Roswell](https://en.wikipedia.org/wiki/Roswell_UFO_incident "Roswell UFO incident")".
 
-## Year - 1977
- Israeli Prime Minister [Menachem Begin](https://en.wikipedia.org/wiki/Menachem_Begin "Menachem Begin") meets in Egypt with its president [Anwar Sadat](https://en.wikipedia.org/wiki/Anwar_Sadat "Anwar Sadat").
+## Year - 1978
+ The inaugural [Paris-Dakar Rally](https://en.wikipedia.org/wiki/Paris-Dakar "Paris-Dakar") begins.
 
-## Year - 1976
- [EgyptAir Flight 864](https://en.wikipedia.org/wiki/EgyptAir_Flight_864 "EgyptAir Flight 864"), a [Boeing 707-366C](https://en.wikipedia.org/wiki/Boeing_707 "Boeing 707"), crashes on approach to [Don Mueang International Airport](https://en.wikipedia.org/wiki/Don_Mueang_International_Airport "Don Mueang International Airport"), killing 71 people.
+## Year - 1975
+ [Tu-144](https://en.wikipedia.org/wiki/Tu-144 "Tu-144"), the world's first commercial [supersonic aircraft](https://en.wikipedia.org/wiki/Supersonic_aircraft "Supersonic aircraft"), surpassing [Mach<span typeof="mw:Entity" id="mwAUo"> </span>2](https://en.wikipedia.org/wiki/Mach_number "Mach number"), goes into service.
 
-## Year - 1971
- [A fire](https://en.wikipedia.org/wiki/Daeyeonggak_Hotel_fire "Daeyeonggak Hotel fire") at the Daeyeonggak Hotel in [Seoul, South Korea](https://en.wikipedia.org/wiki/Seoul,_South_Korea "Seoul, South Korea") kills 164 people.
-
-## Year - 1968
- [Kilvenmani massacre](https://en.wikipedia.org/wiki/Kilvenmani_massacre "Kilvenmani massacre"): Forty-four [Dalits](https://en.wikipedia.org/wiki/Dalit "Dalit") (untouchables) are burnt to death in [Kizhavenmani](https://en.wikipedia.org/wiki/Kizhavenmani "Kizhavenmani") village, Tamil Nadu, a retaliation for a campaign for higher wages by Dalit laborers.
+## Year - 1972
+ [Vietnam War](https://en.wikipedia.org/wiki/Vietnam_War "Vietnam War"): As part of [Operation Linebacker II](https://en.wikipedia.org/wiki/Operation_Linebacker_II "Operation Linebacker II"), 120 American [B-52 Stratofortress](https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress "Boeing B-52 Stratofortress") bombers attacked [Hanoi](https://en.wikipedia.org/wiki/Hanoi "Hanoi"), including 78 launched from [Andersen Air Force Base](https://en.wikipedia.org/wiki/Andersen_Air_Force_Base "Andersen Air Force Base") in [Guam](https://en.wikipedia.org/wiki/Guam "Guam"), the largest single combat launch in [Strategic Air Command](https://en.wikipedia.org/wiki/Strategic_Air_Command "Strategic Air Command") history.
 
 ## Year - 1968
- [Apollo program](https://en.wikipedia.org/wiki/Apollo_program "Apollo program"): <i id="mwAf0">[Apollo 8](https://en.wikipedia.org/wiki/Apollo_8 "Apollo 8")</i> performs the first successful [Trans-Earth injection](https://en.wikipedia.org/wiki/Trans-Earth_injection "Trans-Earth injection") (TEI) maneuver, sending the crew and spacecraft on a trajectory back to [Earth](https://en.wikipedia.org/wiki/Earth "Earth") from [Lunar orbit](https://en.wikipedia.org/wiki/Lunar_orbit "Lunar orbit").
+ [Pan Am Flight 799](https://en.wikipedia.org/wiki/Pan_Am_Flight_799 "Pan Am Flight 799") crashes during takeoff from [Elmendorf Air Force Base](https://en.wikipedia.org/wiki/Elmendorf_Air_Force_Base "Elmendorf Air Force Base"), killing three.
+
+## Year - 1968
+ The [Communist Party of the Philippines](https://en.wikipedia.org/wiki/Communist_Party_of_the_Philippines "Communist Party of the Philippines") is established by [Jose Maria Sison](https://en.wikipedia.org/wiki/Jose_Maria_Sison "Jose Maria Sison"), breaking away from the [Partido Komunista ng Pilipinas-1930](https://en.wikipedia.org/wiki/Partido_Komunista_ng_Pilipinas-1930 "Partido Komunista ng Pilipinas-1930").
+
+## Year - 1966
+ The first [Kwanzaa](https://en.wikipedia.org/wiki/Kwanzaa "Kwanzaa") is celebrated by [Maulana Karenga](https://en.wikipedia.org/wiki/Maulana_Karenga "Maulana Karenga"), the chair of [Black Studies](https://en.wikipedia.org/wiki/Africana_studies "Africana studies") at [California State University, Long Beach](https://en.wikipedia.org/wiki/California_State_University,_Long_Beach "California State University, Long Beach").
 
 ## Year - 1963
- Turkish Cypriot [Bayrak](https://en.wikipedia.org/wiki/Bayrak "Bayrak") Radio begins transmitting in [Cyprus](https://en.wikipedia.org/wiki/Cyprus "Cyprus") after [Turkish Cypriots](https://en.wikipedia.org/wiki/Turkish_Cypriots "Turkish Cypriots") are forcibly excluded from [Cyprus Broadcasting Corporation](https://en.wikipedia.org/wiki/Cyprus_Broadcasting_Corporation "Cyprus Broadcasting Corporation").
+ [The Beatles](https://en.wikipedia.org/wiki/The_Beatles "The Beatles")' "[I Want to Hold Your Hand](https://en.wikipedia.org/wiki/I_Want_to_Hold_Your_Hand "I Want to Hold Your Hand")" and "[I Saw Her Standing There](https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There "I Saw Her Standing There")" are released in the United States, marking the beginning of Beatlemania on an international level.
 
-## Year - 1962
- The [Soviet Union](https://en.wikipedia.org/wiki/Soviet_Union "Soviet Union") conducts its final above-ground [nuclear weapon test](https://en.wikipedia.org/wiki/1962_Soviet_nuclear_tests "1962 Soviet nuclear tests"), in anticipation of the 1963 [Partial Nuclear Test Ban Treaty](https://en.wikipedia.org/wiki/Partial_Nuclear_Test_Ban_Treaty "Partial Nuclear Test Ban Treaty").
+## Year - 1948
+ The last [Soviet](https://en.wikipedia.org/wiki/Soviet_Union "Soviet Union") troops withdraw from [North Korea](https://en.wikipedia.org/wiki/North_Korea "North Korea").
 
-## Year - 1951
- A bomb [explodes](https://en.wikipedia.org/wiki/Murder_of_Harry_and_Harriette_Moore "Murder of Harry and Harriette Moore") at the home of [Harry T. Moore](https://en.wikipedia.org/wiki/Harry_T._Moore "Harry T. Moore") and [Harriette V. S. Moore](https://en.wikipedia.org/wiki/Harriette_Moore "Harriette Moore"), early leaders of the [Civil Rights Movement](https://en.wikipedia.org/wiki/Civil_Rights_Movement "Civil Rights Movement"), killing Harry instantly and fatally wounding Harriette.
+## Year - 1948
+ Cardinal [József Mindszenty](https://en.wikipedia.org/wiki/J%C3%B3zsef_Mindszenty "József Mindszenty") is arrested in Hungary and accused of [treason](https://en.wikipedia.org/wiki/Treason "Treason") and conspiracy.
 
-## Year - 1950
- The [Stone of Scone](https://en.wikipedia.org/wiki/Stone_of_Scone "Stone of Scone"), traditional coronation stone of [British monarchs](https://en.wikipedia.org/wiki/British_Monarch "British Monarch"), [is taken from Westminster Abbey](https://en.wikipedia.org/wiki/Removal_of_the_Stone_of_Scone_in_1950 "Removal of the Stone of Scone in 1950") by [Scottish nationalist](https://en.wikipedia.org/wiki/Scottish_nationalism "Scottish nationalism") students. It later turns up in Scotland on [April 11](https://en.wikipedia.org/wiki/April_11 "April 11"), 1951.
+## Year - 1944
+ World War II: [George S. Patton](https://en.wikipedia.org/wiki/George_S._Patton "George S. Patton")'s [Third Army](https://en.wikipedia.org/wiki/United_States_Army_Central "United States Army Central") [breaks the encirclement](https://en.wikipedia.org/wiki/Siege_of_Bastogne "Siege of Bastogne") of surrounded U.S. forces at [Bastogne](https://en.wikipedia.org/wiki/Bastogne "Bastogne"), Belgium.
 
-## Year - 1946
- The first European self-sustaining [nuclear chain reaction](https://en.wikipedia.org/wiki/Nuclear_chain_reaction "Nuclear chain reaction") is initiated within the [Soviet Union](https://en.wikipedia.org/wiki/Soviet_Union "Soviet Union")'s [F-1 nuclear reactor](https://en.wikipedia.org/wiki/F-1_(nuclear_reactor) "F-1 (nuclear reactor)").
-
-## Year - 1941
- Admiral [Émile Muselier](https://en.wikipedia.org/wiki/%C3%89mile_Muselier "Émile Muselier") seizes the archipelago of [Saint Pierre and Miquelon](https://en.wikipedia.org/wiki/Saint_Pierre_and_Miquelon "Saint Pierre and Miquelon"), which become the first part of France to be liberated by the [Free French Forces](https://en.wikipedia.org/wiki/Free_French_Forces "Free French Forces").
+## Year - 1943
+ [World War II](https://en.wikipedia.org/wiki/World_War_II "World War II"): German warship <i id="mwAQs">[Scharnhorst](https://en.wikipedia.org/wiki/German_battleship_Scharnhorst "German battleship Scharnhorst")</i> is sunk off Norway's [North Cape](https://en.wikipedia.org/wiki/North_Cape_(Norway) "North Cape (Norway)") after a [battle against major Royal Navy forces](https://en.wikipedia.org/wiki/Battle_of_the_North_Cape "Battle of the North Cape").
 
 ## Year - 1941
- [World War II](https://en.wikipedia.org/wiki/World_War_II "World War II"): [Battle of Hong Kong](https://en.wikipedia.org/wiki/Battle_of_Hong_Kong "Battle of Hong Kong") ends, beginning the [Japanese occupation of Hong Kong](https://en.wikipedia.org/wiki/Japanese_occupation_of_Hong_Kong "Japanese occupation of Hong Kong").
+ British Prime Minister Winston Churchill [addresses a joint meeting](https://en.wikipedia.org/wiki/Winston_Churchill's_address_to_Congress_(1941) "Winston Churchill's address to Congress (1941)") of the U.S. Congress.
 
 ## Year - 1941
- Admiral [Chester W. Nimitz](https://en.wikipedia.org/wiki/Chester_W._Nimitz "Chester W. Nimitz"), appointed commander of the [U.S. Pacific Fleet](https://en.wikipedia.org/wiki/United_States_Pacific_Fleet "United States Pacific Fleet") on December 17, arrives at Pearl Harbor.
+ U.S. President [Franklin D. Roosevelt](https://en.wikipedia.org/wiki/Franklin_D._Roosevelt "Franklin D. Roosevelt") signs a bill establishing the fourth Thursday in November as [Thanksgiving Day](https://en.wikipedia.org/wiki/Thanksgiving_(United_States) "Thanksgiving (United States)") in the United States.
 
-## Year - 1932
- A [magnitude 7.6 earthquake in Gansu, China](https://en.wikipedia.org/wiki/1932_Changma_earthquake "1932 Changma earthquake") kills 275 people.
+## Year - 1926
+ World premiere of [Sibelius](https://en.wikipedia.org/wiki/Jean_Sibelius "Jean Sibelius")'s tone poem <i id="mw9Q">[Tapiola](https://en.wikipedia.org/wiki/Tapiola_(Sibelius) "Tapiola (Sibelius)")</i>.
 
-## Year - 1927
- [B. R. Ambedkar](https://en.wikipedia.org/wiki/Dr._Bhimrao_Ramji_Ambedkar "Dr. Bhimrao Ramji Ambedkar") and his followers burn copies of the [Manusmriti](https://en.wikipedia.org/wiki/Manusmriti "Manusmriti") in [Mahad](https://en.wikipedia.org/wiki/Mahad "Mahad"), [Maharashtra](https://en.wikipedia.org/wiki/Maharashtra "Maharashtra"), to protest its treatment of [Dalit](https://en.wikipedia.org/wiki/Dalit "Dalit") people.
+## Year - 1919
+ [Babe Ruth](https://en.wikipedia.org/wiki/Babe_Ruth "Babe Ruth") of the [Boston Red Sox](https://en.wikipedia.org/wiki/Boston_Red_Sox "Boston Red Sox") is sold to the [New York Yankees](https://en.wikipedia.org/wiki/New_York_Yankees "New York Yankees") by owner [Harry Frazee](https://en.wikipedia.org/wiki/Harry_Frazee "Harry Frazee"), allegedly establishing the [Curse of the Bambino](https://en.wikipedia.org/wiki/Curse_of_the_Bambino "Curse of the Bambino") superstition.
 
-## Year - 1915
- The [National Protection War](https://en.wikipedia.org/wiki/National_Protection_War "National Protection War") breaks out against the [Empire of China](https://en.wikipedia.org/wiki/Empire_of_China_(1915-1916) "Empire of China (1915-1916)"), as military leaders [Cai E](https://en.wikipedia.org/wiki/Cai_E "Cai E") and [Tang Jiyao](https://en.wikipedia.org/wiki/Tang_Jiyao "Tang Jiyao") proclaim the independence of [Yunnan](https://en.wikipedia.org/wiki/Yunnan "Yunnan") and begin a campaign to restore the [Republic](https://en.wikipedia.org/wiki/Republic_of_China_(1912-1949) "Republic of China (1912-1949)").
+## Year - 1898
+ [Marie](https://en.wikipedia.org/wiki/Marie_Curie "Marie Curie") and [Pierre Curie](https://en.wikipedia.org/wiki/Pierre_Curie "Pierre Curie") announce the isolation of [radium](https://en.wikipedia.org/wiki/Radium "Radium").
 
-## Year - 1914
- [World War I](https://en.wikipedia.org/wiki/World_War_I "World War I"): A [series of unofficial truces](https://en.wikipedia.org/wiki/Christmas_truce "Christmas truce") occur across the [Western Front](https://en.wikipedia.org/wiki/Western_Front_(World_War_I) "Western Front (World War I)") to celebrate [Christmas](https://en.wikipedia.org/wiki/Christmas "Christmas").
+## Year - 1871
+ <i id="mw1g">[Thespis](https://en.wikipedia.org/wiki/Thespis_(opera) "Thespis (opera)")</i>, the first [Gilbert and Sullivan](https://en.wikipedia.org/wiki/Gilbert_and_Sullivan "Gilbert and Sullivan") collaboration, debuts.
 
-## Year - 1913
- Disfellowshipped [Adventist](https://en.wikipedia.org/wiki/Adventist "Adventist") lay preacher [Felix Manalo](https://en.wikipedia.org/wiki/Felix_Manalo "Felix Manalo") begins the [new religious movement](https://en.wikipedia.org/wiki/New_religious_movement "New religious movement") known as the <i id="mwAX4">[Iglesia ni Cristo](https://en.wikipedia.org/wiki/Iglesia_ni_Cristo "Iglesia ni Cristo")</i> with the baptism of its first members.
+## Year - 1862
+ [Dakota War of 1862](https://en.wikipedia.org/wiki/Dakota_War_of_1862 "Dakota War of 1862"): The [largest mass-hanging in U.S. history](https://en.wikipedia.org/wiki/1862_Mankato_mass_execution "1862 Mankato mass execution") takes place in [Mankato, Minnesota](https://en.wikipedia.org/wiki/Mankato,_Minnesota "Mankato, Minnesota"), where 38 Native American prisoners are hanged.
 
-## Year - 1870
- [Wagner](https://en.wikipedia.org/wiki/Wagner "Wagner")'s <i id="mwAXA">[Siegfried Idyll](https://en.wikipedia.org/wiki/Siegfried_Idyll "Siegfried Idyll")</i> is first performed.
+## Year - 1862
+ American Civil War: The [Battle of Chickasaw Bayou](https://en.wikipedia.org/wiki/Battle_of_Chickasaw_Bayou "Battle of Chickasaw Bayou") begins as [Union](https://en.wikipedia.org/wiki/Union_(American_Civil_War) "Union (American Civil War)") General [William T. Sherman](https://en.wikipedia.org/wiki/William_Tecumseh_Sherman "William Tecumseh Sherman") starts landing his troops in an attempt to advance on [Vicksburg, Mississippi](https://en.wikipedia.org/wiki/Vicksburg,_Mississippi "Vicksburg, Mississippi").
 
-## Year - 1868
- [Pardons for ex-Confederates](https://en.wikipedia.org/wiki/Pardons_for_ex-Confederates "Pardons for ex-Confederates"): United States President [Andrew Johnson](https://en.wikipedia.org/wiki/Andrew_Johnson "Andrew Johnson") grants an unconditional [pardon](https://en.wikipedia.org/wiki/Pardon "Pardon") to all [Confederate](https://en.wikipedia.org/wiki/Confederate_States_Army "Confederate States Army") veterans.
+## Year - 1861
+ [American Civil War](https://en.wikipedia.org/wiki/American_Civil_War "American Civil War"): The [<i id="mwtw">Trent</i> Affair](https://en.wikipedia.org/wiki/Trent_Affair "Trent Affair"): [Confederate](https://en.wikipedia.org/wiki/Confederate_States_of_America "Confederate States of America") diplomatic envoys [James Murray Mason](https://en.wikipedia.org/wiki/James_M._Mason "James M. Mason") and [John Slidell](https://en.wikipedia.org/wiki/John_Slidell "John Slidell") are freed by the United States government, thus easing tensions between the U.S. and the United Kingdom.
 
-## Year - 1837
- [Second Seminole War](https://en.wikipedia.org/wiki/Second_Seminole_War "Second Seminole War"): American general [Zachary Taylor](https://en.wikipedia.org/wiki/Zachary_Taylor "Zachary Taylor") leads 1,100 troops against the [Seminoles](https://en.wikipedia.org/wiki/Seminole "Seminole") at the [Battle of Lake Okeechobee](https://en.wikipedia.org/wiki/Battle_of_Lake_Okeechobee "Battle of Lake Okeechobee").
+## Year - 1860
+ First [Rules derby](https://en.wikipedia.org/wiki/Rules_derby "Rules derby") is held between [Sheffield F.C.](https://en.wikipedia.org/wiki/Sheffield_F.C. "Sheffield F.C.") and [Hallam F.C.](https://en.wikipedia.org/wiki/Hallam_F.C. "Hallam F.C."), the oldest football fixture in the world.
 
-## Year - 1831
- The [Great Jamaican Slave Revolt](https://en.wikipedia.org/wiki/Baptist_War "Baptist War") begins; up to 20% of [Jamaica](https://en.wikipedia.org/wiki/Jamaica "Jamaica")'s slaves mobilize in an ultimately unsuccessful fight for freedom.
+## Year - 1843
+ The discovery of [octonions](https://en.wikipedia.org/wiki/Octonions "Octonions") by [John T. Graves](https://en.wikipedia.org/wiki/John_T._Graves "John T. Graves"), who denoted them with a boldface <b id="mwoQ">O</b>, was announced to his mathematician friend [William Hamilton](https://en.wikipedia.org/wiki/William_Rowan_Hamilton "William Rowan Hamilton"), discoverer of [quaternions](https://en.wikipedia.org/wiki/Quaternions "Quaternions"), in a letter on this date.
 
-## Year - 1826
- The [Eggnog Riot](https://en.wikipedia.org/wiki/Eggnog_Riot "Eggnog Riot") at the [United States Military Academy](https://en.wikipedia.org/wiki/United_States_Military_Academy "United States Military Academy") concludes after beginning the previous evening.
+## Year - 1825
+ Advocates of [liberalism](https://en.wikipedia.org/wiki/Liberalism "Liberalism") in Russia rise up against [Czar Nicholas I](https://en.wikipedia.org/wiki/Nicholas_I_of_Russia "Nicholas I of Russia") in the [Decembrist revolt](https://en.wikipedia.org/wiki/Decembrist_revolt "Decembrist revolt"), but are later suppressed.
 
-## Year - 1815
- The [Handel and Haydn Society](https://en.wikipedia.org/wiki/Handel_and_Haydn_Society "Handel and Haydn Society"), oldest continually performing arts organization in the United States, gives its first performance.
+## Year - 1811
+ A [theater fire](https://en.wikipedia.org/wiki/Richmond_Theatre_fire "Richmond Theatre fire") in [Richmond, Virginia](https://en.wikipedia.org/wiki/Richmond,_Virginia "Richmond, Virginia") kills 72 people, including the [Governor of Virginia](https://en.wikipedia.org/wiki/Governor_of_Virginia "Governor of Virginia") [George William Smith](https://en.wikipedia.org/wiki/George_William_Smith_(politician) "George William Smith (politician)") and the president of the First National Bank of Virginia [Abraham B. Venable](https://en.wikipedia.org/wiki/Abraham_B._Venable "Abraham B. Venable").
 
-## Year - 1814
- Rev. [Samuel Marsden](https://en.wikipedia.org/wiki/Samuel_Marsden "Samuel Marsden") holds the first Christian service on land in New Zealand at [Rangihoua Bay](https://en.wikipedia.org/wiki/Rangihoua_Bay "Rangihoua Bay").
+## Year - 1806
+ Battles of [Pultusk](https://en.wikipedia.org/wiki/Battle_of_Pu%C5%82tusk "Battle of Pułtusk") and [Golymin](https://en.wikipedia.org/wiki/Battle_of_Golymin "Battle of Golymin"): Russian forces hold [French](https://en.wikipedia.org/wiki/First_French_Empire "First French Empire") forces under [Napoleon](https://en.wikipedia.org/wiki/Napoleon "Napoleon").
 
-## Year - 1809
- Dr. [Ephraim McDowell](https://en.wikipedia.org/wiki/Ephraim_McDowell "Ephraim McDowell") performs the first [ovariotomy](https://en.wikipedia.org/wiki/Ovariotomy "Ovariotomy"), removing a 22-pound [tumor](https://en.wikipedia.org/wiki/Neoplasm "Neoplasm").
+## Year - 1805
+ Austria and France sign the [Treaty of Pressburg](https://en.wikipedia.org/wiki/Peace_of_Pressburg_(1805) "Peace of Pressburg (1805)").
+
+## Year - 1799
+ [Henry Lee III](https://en.wikipedia.org/wiki/Henry_Lee_III "Henry Lee III")'s eulogy to [George Washington](https://en.wikipedia.org/wiki/George_Washington "George Washington") in congress declares him as "first in war, first in peace and first in the hearts of his countrymen".
 
 ## Year - 1793
- [Northwest Indian War](https://en.wikipedia.org/wiki/Northwest_Indian_War "Northwest Indian War"): General ["Mad Anthony" Wayne](https://en.wikipedia.org/wiki/Anthony_Wayne "Anthony Wayne") and a [300 man detachment](https://en.wikipedia.org/wiki/Legion_of_the_United_States "Legion of the United States") identify the site of [St. Clair's 1791 defeat](https://en.wikipedia.org/wiki/St._Clair's_defeat "St. Clair's defeat") by the large number of unburied human remains at modern [Fort Recovery, Ohio](https://en.wikipedia.org/wiki/Fort_Recovery,_Ohio "Fort Recovery, Ohio").
+ [Second Battle of Wissembourg](https://en.wikipedia.org/wiki/Second_Battle_of_Wissembourg_(1793) "Second Battle of Wissembourg (1793)"): France defeats Austria.
+
+## Year - 1790
+ [Louis XVI](https://en.wikipedia.org/wiki/Louis_XVI "Louis XVI") of France gives his public assent to [Civil Constitution of the Clergy](https://en.wikipedia.org/wiki/Civil_Constitution_of_the_Clergy "Civil Constitution of the Clergy") during the [French Revolution](https://en.wikipedia.org/wiki/French_Revolution "French Revolution").
 
 ## Year - 1776
- [American Revolutionary War](https://en.wikipedia.org/wiki/American_Revolutionary_War "American Revolutionary War"): General [George Washington](https://en.wikipedia.org/wiki/George_Washington "George Washington") and the [Continental Army](https://en.wikipedia.org/wiki/Continental_Army "Continental Army") [cross the Delaware River](https://en.wikipedia.org/wiki/George_Washington's_crossing_of_the_Delaware_River "George Washington's crossing of the Delaware River") at night to [attack](https://en.wikipedia.org/wiki/Battle_of_Trenton "Battle of Trenton") [Hessian](https://en.wikipedia.org/wiki/Hessian_(soldier) "Hessian (soldier)") forces serving [Great Britain](https://en.wikipedia.org/wiki/Kingdom_of_Great_Britain "Kingdom of Great Britain") at [Trenton, New Jersey](https://en.wikipedia.org/wiki/Trenton,_New_Jersey "Trenton, New Jersey"), the next day.
+ [American Revolutionary War](https://en.wikipedia.org/wiki/American_Revolutionary_War "American Revolutionary War"): In the [Battle of Trenton](https://en.wikipedia.org/wiki/Battle_of_Trenton "Battle of Trenton"), the [Continental Army](https://en.wikipedia.org/wiki/Continental_Army "Continental Army") under General [George Washington](https://en.wikipedia.org/wiki/George_Washington "George Washington") executes a successful surprise attack and defeats a garrison of [Hessian forces](https://en.wikipedia.org/wiki/Hessian_(soldier) "Hessian (soldier)") serving [Great Britain](https://en.wikipedia.org/wiki/Kingdom_of_Great_Britain "Kingdom of Great Britain").
 
-## Year - 1766
- [Mapuches](https://en.wikipedia.org/wiki/Mapuche "Mapuche") in [Chile](https://en.wikipedia.org/wiki/Colonial_Chile "Colonial Chile") launch a series of surprise attacks against the Spanish starting the [Mapuche uprising of 1766](https://en.wikipedia.org/wiki/Mapuche_uprising_of_1766 "Mapuche uprising of 1766").
+## Year - 1723
+ [Bach](https://en.wikipedia.org/wiki/Johann_Sebastian_Bach "Johann Sebastian Bach") led the first performance of [<i id="mwRQ">Darzu ist erschienen der Sohn Gottes</i>, BWV 40](https://en.wikipedia.org/wiki/Darzu_ist_erschienen_der_Sohn_Gottes,_BWV_40 "Darzu ist erschienen der Sohn Gottes, BWV 40"), his first [Christmas Cantata](https://en.wikipedia.org/wiki/Christmas_Cantata "Christmas Cantata") composed for Leipzig.
 
-## Year - 1758
- [Halley's Comet](https://en.wikipedia.org/wiki/Halley's_Comet "Halley's Comet") is sighted by [Johann Georg Palitzsch](https://en.wikipedia.org/wiki/Johann_Georg_Palitzsch "Johann Georg Palitzsch"), confirming [Edmund Halley](https://en.wikipedia.org/wiki/Edmund_Halley "Edmund Halley")'s prediction of its passage. This was the first passage of a comet predicted ahead of time.
+## Year - 1709
+ The opera <i id="mwOQ">[Agrippina](https://en.wikipedia.org/wiki/Agrippina_(opera) "Agrippina (opera)")</i> by [George Frideric Handel](https://en.wikipedia.org/wiki/George_Frideric_Handel "George Frideric Handel") premiered in Venice.
 
-## Year - 1725
- [J. S. Bach](https://en.wikipedia.org/wiki/Johann_Sebastian_Bach "Johann Sebastian Bach") leads the first performance of the [Christmas cantata](https://en.wikipedia.org/wiki/Christmas_cantata "Christmas cantata") [<i id="mw_Q">Unser Mund sei voll Lachens</i>, BWV 110](https://en.wikipedia.org/wiki/Unser_Mund_sei_voll_Lachens,_BWV_110 "Unser Mund sei voll Lachens, BWV 110"), making laughter audible in singing.
+## Year - 1704
+ [Second Battle of Anandpur](https://en.wikipedia.org/wiki/Second_Battle_of_Anandpur "Second Battle of Anandpur"): In the Second Battle of Anandpur, Aurangzeb's two generals, Wazir Khan and Zaberdast Khan executed two children of [Guru Gobind Singh](https://en.wikipedia.org/wiki/Guru_Gobind_Singh "Guru Gobind Singh"), Zorawar Singh aged eight and Fateh Singh aged five, by burying them alive into a wall.
 
-## Year - 1724
- [J. S. Bach](https://en.wikipedia.org/wiki/Johann_Sebastian_Bach "Johann Sebastian Bach") leads the first performance of [<i id="mw8A">Gelobet seist du, Jesu Christ</i>, BWV 91](https://en.wikipedia.org/wiki/Gelobet_seist_du,_Jesu_Christ,_BWV_91 "Gelobet seist du, Jesu Christ, BWV 91"), in [Leipzig](https://en.wikipedia.org/wiki/Leipzig "Leipzig"), based on Luther's 1524 [Christmas hymn](https://en.wikipedia.org/wiki/Gelobet_seist_du,_Jesu_Christ "Gelobet seist du, Jesu Christ").
+## Year - 1481
+ [Battle of Westbroek](https://en.wikipedia.org/wiki/Battle_of_Westbroek "Battle of Westbroek"): An army of 4,000 to 5,000 soldiers raised by [David of Burgundy](https://en.wikipedia.org/wiki/David_of_Burgundy "David of Burgundy"), [Bishop of Utrecht](https://en.wikipedia.org/wiki/List_of_bishops_and_archbishops_of_Utrecht "List of bishops and archbishops of Utrecht"), attacks an armed mob of people from nearby [Utrecht](https://en.wikipedia.org/wiki/Utrecht "Utrecht") who were trying to avenge the massacre of the inhabitants of Westbroek.
 
-## Year - 1559
- [Pope Pius IV](https://en.wikipedia.org/wiki/Pope_Pius_IV "Pope Pius IV") is [elected](https://en.wikipedia.org/wiki/1559_papal_conclave "1559 papal conclave"), four months after his predecessor's death.
+## Year - 887
+[Berengar I](https://en.wikipedia.org/wiki/Berengar_I_of_Italy "Berengar I of Italy") is elected as king of [Italy](https://en.wikipedia.org/wiki/Kingdom_of_Italy_(Holy_Roman_Empire) "Kingdom of Italy (Holy Roman Empire)") by the lords of [Lombardy](https://en.wikipedia.org/wiki/Lombardy "Lombardy"). He is crowned with the [Iron Crown of Lombardy](https://en.wikipedia.org/wiki/Iron_Crown_of_Lombardy "Iron Crown of Lombardy") at [Pavia](https://en.wikipedia.org/wiki/Pavia "Pavia").
 
-## Year - 1553
- [Battle of Tucapel](https://en.wikipedia.org/wiki/Battle_of_Tucapel "Battle of Tucapel"): [Mapuche](https://en.wikipedia.org/wiki/Mapuche "Mapuche") rebels under [Lautaro](https://en.wikipedia.org/wiki/Lautaro "Lautaro") defeat the Spanish [conquistadors](https://en.wikipedia.org/wiki/Conquistador "Conquistador") and executes the governor of [Chile](https://en.wikipedia.org/wiki/Chile "Chile"), [Pedro de Valdivia](https://en.wikipedia.org/wiki/Pedro_de_Valdivia "Pedro de Valdivia").
-
-## Year - 1492
- The [carrack](https://en.wikipedia.org/wiki/Carrack "Carrack") <i id="mwzQ">[Santa María](https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_(ship) "Santa María (ship)")</i>, commanded by [Christopher Columbus](https://en.wikipedia.org/wiki/Christopher_Columbus "Christopher Columbus"), runs onto a [reef](https://en.wikipedia.org/wiki/Reef "Reef") off [Haiti](https://en.wikipedia.org/wiki/Haiti "Haiti") due to an improper [watch](https://en.wikipedia.org/wiki/Watch_system "Watch system").
-
-## Year - 1356
- [Charles IV, Holy Roman Emperor](https://en.wikipedia.org/wiki/Charles_IV,_Holy_Roman_Emperor "Charles IV, Holy Roman Emperor"), promulgates the [Golden Bull](https://en.wikipedia.org/wiki/Golden_Bull_of_1356 "Golden Bull of 1356"), a [constitution](https://en.wikipedia.org/wiki/Constitution "Constitution") for [his empire](https://en.wikipedia.org/wiki/Holy_Roman_Empire "Holy Roman Empire").
-
-## Year - 1261
- Eleven-year-old [John IV Laskaris](https://en.wikipedia.org/wiki/John_IV_Laskaris "John IV Laskaris") of the restored [Eastern Roman Empire](https://en.wikipedia.org/wiki/Byzantine_Empire "Byzantine Empire") is deposed and blinded by orders of his co-ruler [Michael VIII Palaiologos](https://en.wikipedia.org/wiki/Michael_VIII_Palaiologos "Michael VIII Palaiologos").
-
-## Year - 1130
- Count [Roger II of Sicily](https://en.wikipedia.org/wiki/Roger_II_of_Sicily "Roger II of Sicily") is crowned the first king of [Sicily](https://en.wikipedia.org/wiki/Kingdom_of_Sicily "Kingdom of Sicily").
-
-## Year - 1100
- [Baldwin of Boulogne](https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem "Baldwin I of Jerusalem") is crowned the first [King of Jerusalem](https://en.wikipedia.org/wiki/King_of_Jerusalem "King of Jerusalem") in the [Church of the Nativity](https://en.wikipedia.org/wiki/Church_of_the_Nativity "Church of the Nativity") in [Bethlehem](https://en.wikipedia.org/wiki/Bethlehem "Bethlehem").
-
-## Year - 1076
- Coronation of [Bolesław II the Generous](https://en.wikipedia.org/wiki/Boles%C5%82aw_II_the_Generous "Bolesław II the Generous") as king of Poland.
-
-## Year - 1066
- [William the Conqueror](https://en.wikipedia.org/wiki/William_the_Conqueror "William the Conqueror"), [Duke of Normandy](https://en.wikipedia.org/wiki/Duke_of_Normandy "Duke of Normandy") is [crowned king of England](https://en.wikipedia.org/wiki/Coronation_of_William_I "Coronation of William I"), at [Westminster Abbey](https://en.wikipedia.org/wiki/Westminster_Abbey "Westminster Abbey"), [London](https://en.wikipedia.org/wiki/London "London").
-
-## Year - 1046
- [Henry III](https://en.wikipedia.org/wiki/Henry_III,_Holy_Roman_Emperor "Henry III, Holy Roman Emperor") is crowned [Holy Roman Emperor](https://en.wikipedia.org/wiki/Holy_Roman_Emperor "Holy Roman Emperor") by [Pope Clement II](https://en.wikipedia.org/wiki/Pope_Clement_II "Pope Clement II").
-
-## Year - 1025
- Coronation of [Mieszko II Lambert](https://en.wikipedia.org/wiki/Mieszko_II_Lambert "Mieszko II Lambert") as king of Poland.
-
-## Year - 1013
- [Sweyn Forkbeard](https://en.wikipedia.org/wiki/Sweyn_Forkbeard "Sweyn Forkbeard") takes control of the [Danelaw](https://en.wikipedia.org/wiki/Danelaw "Danelaw") and is proclaimed king of [England](https://en.wikipedia.org/wiki/Kingdom_of_England "Kingdom of England").
-
-## Year - 1000
- The foundation of the [Kingdom of Hungary](https://en.wikipedia.org/wiki/Kingdom_of_Hungary "Kingdom of Hungary"): Hungary is established as a Christian kingdom by [Stephen I of Hungary](https://en.wikipedia.org/wiki/Stephen_I_of_Hungary "Stephen I of Hungary").
-
-## Year - 820
-Eastern Emperor [Leo V](https://en.wikipedia.org/wiki/Leo_V_the_Armenian "Leo V the Armenian") is murdered in a [church](https://en.wikipedia.org/wiki/Church_of_the_Virgin_of_the_Pharos "Church of the Virgin of the Pharos") of the [Great Palace](https://en.wikipedia.org/wiki/Great_Palace_of_Constantinople "Great Palace of Constantinople") of [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople") by followers of [Michael II](https://en.wikipedia.org/wiki/Michael_II "Michael II").
-
-## Year - 800
-The coronation of [Charlemagne](https://en.wikipedia.org/wiki/Charlemagne "Charlemagne") as [Holy Roman Emperor](https://en.wikipedia.org/wiki/Holy_Roman_Emperor "Holy Roman Emperor"), in Rome.
-
-## Year - 597
-[Augustine of Canterbury](https://en.wikipedia.org/wiki/Augustine_of_Canterbury "Augustine of Canterbury") and his fellow-labourers baptise in [Kent](https://en.wikipedia.org/wiki/Kingdom_of_Kent "Kingdom of Kent") more than 10,000 [Anglo-Saxons](https://en.wikipedia.org/wiki/Anglo-Saxons "Anglo-Saxons").
-
-## Year - 508
-[Clovis I](https://en.wikipedia.org/wiki/Clovis_I "Clovis I"), king of the [Franks](https://en.wikipedia.org/wiki/Franks "Franks"), is [baptized](https://en.wikipedia.org/wiki/Baptism "Baptism") into the [Catholic](https://en.wikipedia.org/wiki/Catholicism "Catholicism") faith at [Reims](https://en.wikipedia.org/wiki/Reims "Reims"), by [Saint Remigius](https://en.wikipedia.org/wiki/Saint_Remigius "Saint Remigius").
-
-## Year - 350
-[Vetranio](https://en.wikipedia.org/wiki/Vetranio "Vetranio") meets [Constantius II](https://en.wikipedia.org/wiki/Constantius_II "Constantius II") at [Naissus](https://en.wikipedia.org/wiki/Ni%C5%A1 "Niš") ([Serbia](https://en.wikipedia.org/wiki/Serbia "Serbia")) and is forced to abdicate his imperial title. Constantius allows him to live as a private citizen on a state pension.
-
-## Year - 336
-First documented sign of [Christmas](https://en.wikipedia.org/wiki/Christmas "Christmas") celebration in Rome.
-
-## Year - 333
-Roman Emperor [Constantine the Great](https://en.wikipedia.org/wiki/Constantine_the_Great "Constantine the Great") elevates his youngest son [Constans](https://en.wikipedia.org/wiki/Constans "Constans") to the rank of <i id="mwKg">[Caesar](https://en.wikipedia.org/wiki/Caesar_(title) "Caesar (title)")</i>.
-
-## Year - 274
-A [temple](https://en.wikipedia.org/wiki/Temple_of_the_Sun_(Rome) "Temple of the Sun (Rome)") to [Sol Invictus](https://en.wikipedia.org/wiki/Sol_Invictus "Sol Invictus") is dedicated in [Rome](https://en.wikipedia.org/wiki/Ancient_Rome "Ancient Rome") by Emperor [Aurelian](https://en.wikipedia.org/wiki/Aurelian "Aurelian").
-
-## Year - 36
-orces of [Emperor Guangwu](https://en.wikipedia.org/wiki/Emperor_Guangwu "Emperor Guangwu") of the [Eastern Han](https://en.wikipedia.org/wiki/Eastern_Han "Eastern Han"), under the command of [Wu Han](https://en.wikipedia.org/wiki/Wu_Han_(Han_dynasty) "Wu Han (Han dynasty)"), conquer the separatist [Chengjia](https://en.wikipedia.org/wiki/Chengjia "Chengjia") empire, reuniting China.
+## Year - 795
+Election of [Pope Leo III](https://en.wikipedia.org/wiki/Pope_Leo_III "Pope Leo III").
 
 <br />
 
-> _Last Updated: 12/25/2026, 8:00:58 PM (in GMT)_
+> _Last Updated: 12/26/2026, 8:55:46 AM (in GMT)_
