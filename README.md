@@ -1,132 +1,111 @@
 
 # Today's History 📜
 
-28th December 2026
+29th December 2026
 
 
-## Year - 2025
- Unrest in the form of [mass protests erupt](https://en.wikipedia.org/wiki/2025-2026_Iranian_protests "2025-2026 Iranian protests") across [Iran](https://en.wikipedia.org/wiki/Iran "Iran"), the largest uprising in the country since the [Iranian Revolution](https://en.wikipedia.org/wiki/Iranian_Revolution "Iranian Revolution").
+## Year - 2024
+ [Jeju Air Flight 2216](https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216 "Jeju Air Flight 2216") crashes into a wall in [Muan](https://en.wikipedia.org/wiki/Muan_International_Airport "Muan International Airport"), [South Korea](https://en.wikipedia.org/wiki/South_Korea "South Korea"), killing 179 of the 181 occupants. It is the worst aircraft accident on South Korean soil in history.
 
-## Year - 2019
- A [truck bomb is detonated](https://en.wikipedia.org/wiki/December_2019_Mogadishu_bombing "December 2019 Mogadishu bombing") in [Mogadishu](https://en.wikipedia.org/wiki/Mogadishu "Mogadishu"), Somalia, killing at least 85 people and injuring over 140 more. The militant group [Al-Shabaab](https://en.wikipedia.org/wiki/Al-Shabaab_(militant_group) "Al-Shabaab (militant group)") claims responsibility.
+## Year - 2023
+ [South Africa](https://en.wikipedia.org/wiki/South_Africa "South Africa") files [a genocide case](https://en.wikipedia.org/wiki/South_Africa's_genocide_case_against_Israel "South Africa's genocide case against Israel") against [Israel](https://en.wikipedia.org/wiki/Israel "Israel") at the [International Court of Justice](https://en.wikipedia.org/wiki/International_Court_of_Justice "International Court of Justice") over [Israeli conducts](https://en.wikipedia.org/wiki/Gaza_genocide "Gaza genocide") in the [Gaza Strip](https://en.wikipedia.org/wiki/Gaza_Strip "Gaza Strip").
 
-## Year - 2014
- Nine people die and another 19 are reported missing, when the [MS <i id="mwARk">Norman Atlantic</i>](https://en.wikipedia.org/wiki/MS_Norman_Atlantic "MS Norman Atlantic") catches fire in the [Strait of Otranto](https://en.wikipedia.org/wiki/Strait_of_Otranto "Strait of Otranto"), in the [Adriatic Sea](https://en.wikipedia.org/wiki/Adriatic_Sea "Adriatic Sea"), in Italian waters.
+## Year - 2020
+ [A magnitude 6.4 earthquake](https://en.wikipedia.org/wiki/2020_Petrinja_earthquake "2020 Petrinja earthquake") hits near the town of [Petrinja](https://en.wikipedia.org/wiki/Petrinja "Petrinja") in [Sisak-Moslavina County](https://en.wikipedia.org/wiki/Sisak-Moslavina_County "Sisak-Moslavina County"), [Croatia](https://en.wikipedia.org/wiki/Croatia "Croatia"), killing seven people.
 
-## Year - 2014
- [Indonesia AirAsia Flight 8501](https://en.wikipedia.org/wiki/Indonesia_AirAsia_Flight_8501 "Indonesia AirAsia Flight 8501") crashes into the [Karimata Strait](https://en.wikipedia.org/wiki/Karimata_Strait "Karimata Strait") en route from [Surabaya](https://en.wikipedia.org/wiki/Juanda_International_Airport "Juanda International Airport") to [Singapore](https://en.wikipedia.org/wiki/Singapore_Changi_Airport "Singapore Changi Airport"), killing all 162 people aboard.
+## Year - 2013
+ Seven-time [Formula One](https://en.wikipedia.org/wiki/Formula_One "Formula One") [champion](https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions "List of Formula One World Drivers' Champions") [Michael Schumacher](https://en.wikipedia.org/wiki/Michael_Schumacher "Michael Schumacher") suffers a massive head injury while skiing in the French Alps.
 
-## Year - 2009
- [Forty-three people die in a suicide bombing](https://en.wikipedia.org/wiki/2009_Karachi_bombing "2009 Karachi bombing") in [Karachi](https://en.wikipedia.org/wiki/Karachi "Karachi"), Pakistan, where [Shia](https://en.wikipedia.org/wiki/Shia_Islam "Shia Islam") Muslims are observing the [Day of Ashura](https://en.wikipedia.org/wiki/Day_of_Ashura "Day of Ashura").
+## Year - 2013
+ A [suicide bomb attack](https://en.wikipedia.org/wiki/December_2013_Volgograd_bombings "December 2013 Volgograd bombings") at the [Volgograd-1 railway station](https://en.wikipedia.org/wiki/Volgograd_railway_station "Volgograd railway station") in the southern Russian city of [Volgograd](https://en.wikipedia.org/wiki/Volgograd "Volgograd") kills at least 18 people and wounds 40 others.
+
+## Year - 2012
+ A [Tupolev Tu-204](https://en.wikipedia.org/wiki/Tupolev_Tu-204 "Tupolev Tu-204") airliner [crashes in a ditch](https://en.wikipedia.org/wiki/Red_Wings_Airlines_Flight_9268 "Red Wings Airlines Flight 9268") between the airport fence and the [M3 highway](https://en.wikipedia.org/wiki/M3_highway_(Russia) "M3 highway (Russia)") after overshooting a runway at [Vnukovo International Airport](https://en.wikipedia.org/wiki/Vnukovo_International_Airport "Vnukovo International Airport") in Moscow, Russia, killing five people and leaving three others critically injured.
 
 ## Year - 2006
- [War in Somalia](https://en.wikipedia.org/wiki/War_in_Somalia_(2006-09) "War in Somalia (2006-09)"): The militaries of [Somalia](https://en.wikipedia.org/wiki/Somalia "Somalia")'s [Transitional Federal Government](https://en.wikipedia.org/wiki/Transitional_Federal_Government_of_Somalia "Transitional Federal Government of Somalia") and [Ethiopian](https://en.wikipedia.org/wiki/Ethiopia "Ethiopia") troops [capture Mogadishu](https://en.wikipedia.org/wiki/Fall_of_Mogadishu "Fall of Mogadishu") unopposed.
+ The UK settles its [Anglo-American loan](https://en.wikipedia.org/wiki/Anglo-American_loan "Anglo-American loan"), post-WWII loan debt.
+
+## Year - 2003
+ The last known speaker of [Akkala Sami](https://en.wikipedia.org/wiki/Akkala_Sami_language "Akkala Sami language") dies, rendering the language extinct.
+
+## Year - 1998
+ Leaders of the [Khmer Rouge](https://en.wikipedia.org/wiki/Khmer_Rouge "Khmer Rouge") apologize for the [Cambodian genocide](https://en.wikipedia.org/wiki/Cambodian_genocide "Cambodian genocide") that claimed over one million lives.
+
+## Year - 1996
+ [Guatemala](https://en.wikipedia.org/wiki/Guatemala "Guatemala") and leaders of [Guatemalan National Revolutionary Unity](https://en.wikipedia.org/wiki/Guatemalan_National_Revolutionary_Unity "Guatemalan National Revolutionary Unity") sign a peace accord ending a 36-year [civil war](https://en.wikipedia.org/wiki/Guatemalan_Civil_War "Guatemalan Civil War").
+
+## Year - 1994
+ [Turkish Airlines Flight 278](https://en.wikipedia.org/wiki/Turkish_Airlines_Flight_278 "Turkish Airlines Flight 278") (a [Boeing 737-400](https://en.wikipedia.org/wiki/Boeing_737_Classic "Boeing 737 Classic")) crashes on approach to [Van Ferit Melen Airport](https://en.wikipedia.org/wiki/Van_Ferit_Melen_Airport "Van Ferit Melen Airport") in [Van, Turkey](https://en.wikipedia.org/wiki/Van,_Turkey "Van, Turkey"), killing 57 of the 76 people on board.
+
+## Year - 1992
+ [Fernando Collor de Mello](https://en.wikipedia.org/wiki/Fernando_Collor_de_Mello "Fernando Collor de Mello"), president of Brazil, tries to resign amidst corruption charges, but is then impeached.
 
 ## Year - 1989
- A [magnitude 5.6 earthquake](https://en.wikipedia.org/wiki/1989_Newcastle_earthquake "1989 Newcastle earthquake") hits [Newcastle, New South Wales](https://en.wikipedia.org/wiki/Newcastle,_New_South_Wales "Newcastle, New South Wales"), Australia, killing 13 people.
+ The [Nikkei 225](https://en.wikipedia.org/wiki/Nikkei_225 "Nikkei 225") for the [Tokyo Stock Exchange](https://en.wikipedia.org/wiki/Tokyo_Stock_Exchange "Tokyo Stock Exchange") hits its all-time intra-day high of 38,957.44 and closing high at 38,915.87, serving as the apex of the [Japanese asset price bubble](https://en.wikipedia.org/wiki/Japanese_asset_price_bubble "Japanese asset price bubble").
 
-## Year - 1978
- [United Airlines Flight 173](https://en.wikipedia.org/wiki/United_Airlines_Flight_173 "United Airlines Flight 173") crashes in a residential neighborhood near [Portland International Airport](https://en.wikipedia.org/wiki/Portland_International_Airport "Portland International Airport"), killing 10 people.
+## Year - 1989
+ Czech writer, philosopher and dissident [Václav Havel](https://en.wikipedia.org/wiki/V%C3%A1clav_Havel "Václav Havel") is elected the first post-communist President of [Czechoslovakia](https://en.wikipedia.org/wiki/Czechoslovakia "Czechoslovakia").
 
-## Year - 1973
- The [United States](https://en.wikipedia.org/wiki/United_States "United States") [Endangered Species Act](https://en.wikipedia.org/wiki/Endangered_Species_Act "Endangered Species Act") is signed into law by President [Richard Nixon](https://en.wikipedia.org/wiki/Richard_Nixon "Richard Nixon").
+## Year - 1975
+ A [bomb explodes](https://en.wikipedia.org/wiki/1975_LaGuardia_Airport_bombing "1975 LaGuardia Airport bombing") at [LaGuardia Airport](https://en.wikipedia.org/wiki/LaGuardia_Airport "LaGuardia Airport") in New York City, killing 11 people and injuring more than 75.
 
 ## Year - 1972
- The last scheduled day for induction into the military by the [Selective Service System](https://en.wikipedia.org/wiki/Selective_Service_System "Selective Service System"). Due to the fact that President [Richard Nixon](https://en.wikipedia.org/wiki/Richard_Nixon "Richard Nixon") declared this day a national day of mourning due to former President [Harry S Truman](https://en.wikipedia.org/wiki/Harry_S_Truman "Harry S Truman")'s death, approximately 300 men were not able to report due to most Federal offices being closed. Since the draft was not resumed in 1973, they were never drafted.
+ [Eastern Air Lines Flight 401](https://en.wikipedia.org/wiki/Eastern_Air_Lines_Flight_401 "Eastern Air Lines Flight 401") (a [Lockheed L-1011 TriStar](https://en.wikipedia.org/wiki/Lockheed_L-1011_TriStar "Lockheed L-1011 TriStar")) crashes in the [Florida Everglades](https://en.wikipedia.org/wiki/Florida_Everglades "Florida Everglades") on approach to [Miami International Airport](https://en.wikipedia.org/wiki/Miami_International_Airport "Miami International Airport"), [Florida](https://en.wikipedia.org/wiki/Florida "Florida"), killing 101 of the 176 people on board.
 
-## Year - 1967
- American businesswoman [Muriel Siebert](https://en.wikipedia.org/wiki/Muriel_Siebert "Muriel Siebert") becomes the first woman to own a seat on the [New York Stock Exchange](https://en.wikipedia.org/wiki/New_York_Stock_Exchange "New York Stock Exchange").
+## Year - 1940
+ [World War II](https://en.wikipedia.org/wiki/World_War_II "World War II"): in the [Second Great Fire of London](https://en.wikipedia.org/wiki/Second_Great_Fire_of_London "Second Great Fire of London"), the [Luftwaffe](https://en.wikipedia.org/wiki/Luftwaffe "Luftwaffe") fire-bombs [London](https://en.wikipedia.org/wiki/London "London"), England, killing almost 200 civilians.
 
-## Year - 1958
- ["Greatest Game Ever Played"](https://en.wikipedia.org/wiki/1958_NFL_Championship_Game "1958 NFL Championship Game"): The [Baltimore Colts](https://en.wikipedia.org/wiki/History_of_the_Indianapolis_Colts "History of the Indianapolis Colts") defeat the [New York Giants](https://en.wikipedia.org/wiki/New_York_Giants "New York Giants") in the first ever [National Football League](https://en.wikipedia.org/wiki/National_Football_League "National Football League") [sudden death](https://en.wikipedia.org/wiki/Sudden_death_(sport) "Sudden death (sport)") [overtime](https://en.wikipedia.org/wiki/Overtime_(sports) "Overtime (sports)") game at New York's [Yankee Stadium](https://en.wikipedia.org/wiki/Yankee_Stadium_(1923) "Yankee Stadium (1923)") to win the NFL Championship.
+## Year - 1937
+ The [Irish Free State](https://en.wikipedia.org/wiki/Irish_Free_State "Irish Free State") is replaced by a new state called [Ireland](https://en.wikipedia.org/wiki/Republic_of_Ireland "Republic of Ireland") with the adoption of a new [constitution](https://en.wikipedia.org/wiki/Constitution_of_Ireland "Constitution of Ireland").
 
-## Year - 1956
- [Chin Peng](https://en.wikipedia.org/wiki/Chin_Peng "Chin Peng"), [David Marshall](https://en.wikipedia.org/wiki/David_Marshall_(Singaporean_politician) "David Marshall (Singaporean politician)") and [Tunku Abdul Rahman](https://en.wikipedia.org/wiki/Tunku_Abdul_Rahman "Tunku Abdul Rahman") meet in [Baling](https://en.wikipedia.org/wiki/Baling "Baling"), [Malaya](https://en.wikipedia.org/wiki/Federation_of_Malaya "Federation of Malaya") to [try to resolve](https://en.wikipedia.org/wiki/Baling_Talks "Baling Talks") the [Malayan Emergency](https://en.wikipedia.org/wiki/Malayan_Emergency "Malayan Emergency") situation.
+## Year - 1934
+ Japan renounces the [Washington Naval Treaty](https://en.wikipedia.org/wiki/Washington_Naval_Treaty "Washington Naval Treaty") of 1922 and the [London Naval Treaty](https://en.wikipedia.org/wiki/London_Naval_Treaty "London Naval Treaty") of 1930.
 
-## Year - 1948
- The [DC-3](https://en.wikipedia.org/wiki/Douglas_DC-3 "Douglas DC-3") airliner <i id="mwwQ">[NC16002](https://en.wikipedia.org/wiki/1948_Airborne_Transport_DC-3_(DST)_disappearance "1948 Airborne Transport DC-3 (DST) disappearance")</i> disappears <span about="#mwt25" typeof="mw:Transclusion" id="mwww" data-mw='{"parts":[{"template":{"target":{"wt":"convert","href":"./Template:Convert"},"params":{"1":{"wt":"50"},"2":{"wt":"mi"},"3":{"wt":"km"},"order":{"wt":"flip"}},"i":0}}]}'>80 kilometres (50</span><span typeof="mw:Entity" about="#mwt25"> </span><span about="#mwt25">mi)</span> south of [Miami](https://en.wikipedia.org/wiki/Miami "Miami").
+## Year - 1930
+ Sir [Muhammad Iqbal](https://en.wikipedia.org/wiki/Muhammad_Iqbal "Muhammad Iqbal")'s presidential address in [Allahabad](https://en.wikipedia.org/wiki/Prayagraj "Prayagraj") introduces the [two-nation theory](https://en.wikipedia.org/wiki/Two-nation_theory "Two-nation theory") and outlines a vision for the creation of [Pakistan](https://en.wikipedia.org/wiki/Pakistan "Pakistan").
 
-## Year - 1944
- [Maurice Richard](https://en.wikipedia.org/wiki/Maurice_Richard "Maurice Richard") becomes the first player to score eight points in one game of [NHL](https://en.wikipedia.org/wiki/National_Hockey_League "National Hockey League") [ice hockey](https://en.wikipedia.org/wiki/Ice_hockey "Ice hockey").
+## Year - 1913
+ [Cecil B. DeMille](https://en.wikipedia.org/wiki/Cecil_B._DeMille "Cecil B. DeMille") starts filming [Hollywood's](https://en.wikipedia.org/wiki/Hollywood,_Los_Angeles "Hollywood, Los Angeles") first feature film, <i id="mwpw">[The Squaw Man](https://en.wikipedia.org/wiki/The_Squaw_Man_(1914_film) "The Squaw Man (1914 film)")</i>.
 
-## Year - 1943
- World War II: After eight days of brutal [house-to-house fighting](https://en.wikipedia.org/wiki/Urban_warfare "Urban warfare"), the [Battle of Ortona](https://en.wikipedia.org/wiki/Battle_of_Ortona "Battle of Ortona") concludes with the victory of the [1st Canadian Infantry Division](https://en.wikipedia.org/wiki/1st_Canadian_Infantry_Division "1st Canadian Infantry Division") over the [German 1st Parachute Division](https://en.wikipedia.org/wiki/1st_Parachute_Division_(Germany) "1st Parachute Division (Germany)") and the capture of the Italian town of [Ortona](https://en.wikipedia.org/wiki/Ortona "Ortona").
+## Year - 1911
+ [Mongolia](https://en.wikipedia.org/wiki/Mongolia "Mongolia") gains independence from the [Qing dynasty](https://en.wikipedia.org/wiki/Qing_dynasty "Qing dynasty"), enthroning [8th Jebtsundamba Khutughtu](https://en.wikipedia.org/wiki/Bogd_Khan "Bogd Khan") as [Khagan of Mongolia](https://en.wikipedia.org/wiki/Khagan_of_Mongolia "Khagan of Mongolia").
 
-## Year - 1943
- Soviet authorities launch Operation Ulussy, beginning the [deportation of the Kalmyk nation](https://en.wikipedia.org/wiki/Kalmyk_deportations_of_1943 "Kalmyk deportations of 1943") to Siberia and Central Asia.
+## Year - 1890
+ [Wounded Knee Massacre](https://en.wikipedia.org/wiki/Wounded_Knee_Massacre "Wounded Knee Massacre"): On [Pine Ridge Indian Reservation](https://en.wikipedia.org/wiki/Pine_Ridge_Indian_Reservation "Pine Ridge Indian Reservation"), 300 [Lakota](https://en.wikipedia.org/wiki/Lakota_people "Lakota people") are killed by the United States [7th Cavalry Regiment](https://en.wikipedia.org/wiki/7th_Cavalry_Regiment "7th Cavalry Regiment").
 
-## Year - 1941
- [World War II](https://en.wikipedia.org/wiki/World_War_II "World War II"): [Operation Anthropoid](https://en.wikipedia.org/wiki/Operation_Anthropoid "Operation Anthropoid"), the plot to assassinate high-ranking [Nazi](https://en.wikipedia.org/wiki/Nazism "Nazism") officer [Reinhard Heydrich](https://en.wikipedia.org/wiki/Reinhard_Heydrich "Reinhard Heydrich"), commences.
+## Year - 1876
+ The [Ashtabula River railroad disaster](https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster "Ashtabula River railroad disaster") occurs, leaving 64 injured and 92 dead at [Ashtabula, Ohio](https://en.wikipedia.org/wiki/Ashtabula,_Ohio "Ashtabula, Ohio").
 
-## Year - 1918
- [Constance Markievicz](https://en.wikipedia.org/wiki/Constance_Markievicz "Constance Markievicz"), while detained in Holloway prison, becomes the first woman to be elected [Member of Parliament](https://en.wikipedia.org/wiki/Member_of_Parliament_(United_Kingdom) "Member of Parliament (United Kingdom)") (MP) to the [British House of Commons](https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom "House of Commons of the United Kingdom").
+## Year - 1874
+ The military coup of [Gen. Martinez Campos](https://en.wikipedia.org/wiki/Arsenio_Mart%C3%ADnez-Campos_y_Ant%C3%B3n "Arsenio Martínez-Campos y Antón") in [Sagunto](https://en.wikipedia.org/wiki/Sagunto "Sagunto") ends the failed [First Spanish Republic](https://en.wikipedia.org/wiki/First_Spanish_Republic "First Spanish Republic") and the [monarchy is restored](https://en.wikipedia.org/wiki/Restoration_(Spain) "Restoration (Spain)") as [Prince Alfonso](https://en.wikipedia.org/wiki/Alfonso_XII_of_Spain "Alfonso XII of Spain") is proclaimed King of [Spain](https://en.wikipedia.org/wiki/Spain "Spain").
 
-## Year - 1912
- The first [municipally owned](https://en.wikipedia.org/wiki/San_Francisco_Municipal_Railway "San Francisco Municipal Railway") [streetcars](https://en.wikipedia.org/wiki/Tram "Tram") take to the streets in [San Francisco](https://en.wikipedia.org/wiki/San_Francisco "San Francisco").
+## Year - 1862
+ [American Civil War](https://en.wikipedia.org/wiki/American_Civil_War "American Civil War"): The [Battle of Chickasaw Bayou](https://en.wikipedia.org/wiki/Battle_of_Chickasaw_Bayou "Battle of Chickasaw Bayou") ends in a [Union](https://en.wikipedia.org/wiki/Union_(American_Civil_War) "Union (American Civil War)") defeat as forces under General [William T. Sherman](https://en.wikipedia.org/wiki/William_Tecumseh_Sherman "William Tecumseh Sherman") are repulsed with heavy losses by [Confederate](https://en.wikipedia.org/wiki/Confederate_States_of_America "Confederate States of America") troops under General [John C. Pemberton](https://en.wikipedia.org/wiki/John_C._Pemberton "John C. Pemberton").
 
-## Year - 1908
- The 7.1 <span about="#mwt21" typeof="mw:Transclusion" id="mwjw" data-mw='{"parts":[{"template":{"target":{"wt":"M","href":"./Template:M"},"params":{"1":{"wt":"w"}},"i":0}}]}'>M</span><sub about="#mwt21">w</sub><link rel="mw:PageProp/Category" href="./Category:Articles_using_Mw_magnitude_scale" about="#mwt21" id="mwkA"> [Messina earthquake](https://en.wikipedia.org/wiki/1908_Messina_earthquake "1908 Messina earthquake") shakes [Southern Italy](https://en.wikipedia.org/wiki/Southern_Italy "Southern Italy") with a maximum [Mercalli intensity](https://en.wikipedia.org/wiki/Mercalli_intensity_scale "Mercalli intensity scale") of XI (<i id="mwlA">Extreme</i>), killing between about 80,000.
+## Year - 1860
+ The launch of [HMS<span typeof="mw:Entity"> </span><i>Warrior</i>](https://en.wikipedia.org/wiki/HMS_Warrior_(1860) "HMS Warrior (1860)"), with her combination of screw [propeller](https://en.wikipedia.org/wiki/Propeller "Propeller"), iron hull and [iron armour](https://en.wikipedia.org/wiki/Ironclad_warship "Ironclad warship"), renders all previous warships obsolete.
 
-## Year - 1902
- The [Syracuse Athletic Club](https://en.wikipedia.org/wiki/Syracuse_Pros "Syracuse Pros") [defeat](https://en.wikipedia.org/wiki/World_Series_of_Football_(1902-03) "World Series of Football (1902-03)") the [New York Philadelphians](https://en.wikipedia.org/wiki/New_York_(World_Series_of_Football) "New York (World Series of Football)"), 5-0, in the [first indoor professional football](https://en.wikipedia.org/wiki/Indoor_American_football "Indoor American football") game, which was held at [Madison Square Garden](https://en.wikipedia.org/wiki/Madison_Square_Garden_(1890) "Madison Square Garden (1890)").
-
-## Year - 1895
- [Wilhelm Röntgen](https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen "Wilhelm Röntgen") publishes a paper detailing his discovery of a new type of [radiation](https://en.wikipedia.org/wiki/Radiation "Radiation"), which later will be known as [x-rays](https://en.wikipedia.org/wiki/X-ray "X-ray").
-
-## Year - 1895
- The [Lumière brothers](https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re "Auguste and Louis Lumière") perform for their first paying audience at the Grand Cafe in <i id="mwfA">Boulevard des Capucines</i>.
-
-## Year - 1885
- The [Indian National Congress](https://en.wikipedia.org/wiki/Indian_National_Congress "Indian National Congress") is founded in [Bombay Presidency](https://en.wikipedia.org/wiki/Bombay_Presidency "Bombay Presidency"), British India.
-
-## Year - 1879
- [Tay Bridge disaster](https://en.wikipedia.org/wiki/Tay_Bridge_disaster "Tay Bridge disaster"): The central part of the [Tay Rail Bridge](https://en.wikipedia.org/wiki/Tay_Rail_Bridge "Tay Rail Bridge") in [Dundee](https://en.wikipedia.org/wiki/Dundee "Dundee"), Scotland, United Kingdom collapses as a train passes over it, killing 75.
-
-## Year - 1846
- [Iowa](https://en.wikipedia.org/wiki/Iowa "Iowa") is admitted as the 29th [U.S. state](https://en.wikipedia.org/wiki/U.S._state "U.S. state").
-
-## Year - 1836
- Spain recognizes the independence of Mexico with the signing of the [Santa María-Calatrava Treaty](https://en.wikipedia.org/wiki/Spanish_attempts_to_reconquer_Mexico "Spanish attempts to reconquer Mexico").
-
-## Year - 1836
- [South Australia](https://en.wikipedia.org/wiki/South_Australia "South Australia") and [Adelaide](https://en.wikipedia.org/wiki/Adelaide "Adelaide") are founded.
+## Year - 1845
+ The United States [annexes](https://en.wikipedia.org/wiki/Texas_annexation "Texas annexation") the [Republic of Texas](https://en.wikipedia.org/wiki/Republic_of_Texas "Republic of Texas") and admits it as the 28th state.
 
 ## Year - 1835
- [Osceola](https://en.wikipedia.org/wiki/Osceola "Osceola") leads his [Seminole](https://en.wikipedia.org/wiki/Seminole "Seminole") warriors in [Florida](https://en.wikipedia.org/wiki/Florida "Florida") into the [Second Seminole War](https://en.wikipedia.org/wiki/Second_Seminole_War "Second Seminole War") against the United States Army.
+ The [Treaty of New Echota](https://en.wikipedia.org/wiki/Treaty_of_New_Echota "Treaty of New Echota") is signed, ceding all the lands of the [Cherokee](https://en.wikipedia.org/wiki/Cherokee "Cherokee") east of the [Mississippi River](https://en.wikipedia.org/wiki/Mississippi_River "Mississippi River") to the United States.
 
-## Year - 1832
- [John C. Calhoun](https://en.wikipedia.org/wiki/John_C._Calhoun "John C. Calhoun") becomes the first [Vice President of the United States](https://en.wikipedia.org/wiki/Vice_President_of_the_United_States "Vice President of the United States") to resign. He resigned after being elected Senator from South Carolina.
+## Year - 1812
+ [USS<span typeof="mw:Entity"> </span><i>Constitution</i>](https://en.wikipedia.org/wiki/USS_Constitution "USS Constitution"), under the command of [Captain](https://en.wikipedia.org/wiki/Captain_(United_States_O-6) "Captain (United States O-6)") [William Bainbridge](https://en.wikipedia.org/wiki/William_Bainbridge "William Bainbridge"), captures [HMS<span typeof="mw:Entity"> </span><i>Java</i>](https://en.wikipedia.org/wiki/HMS_Java_(1811) "HMS Java (1811)") off the coast of Brazil after a three-hour battle.
 
-## Year - 1795
- Construction of [Yonge Street](https://en.wikipedia.org/wiki/Yonge_Street "Yonge Street"), formerly recognized as the longest street in the world, begins in [York, Upper Canada](https://en.wikipedia.org/wiki/York,_Upper_Canada "York, Upper Canada") (present-day [Toronto](https://en.wikipedia.org/wiki/Toronto "Toronto")).
+## Year - 1778
+ [American Revolutionary War](https://en.wikipedia.org/wiki/American_Revolutionary_War "American Revolutionary War"): British forces under the command of [Lieutenant Colonel](https://en.wikipedia.org/wiki/Lieutenant_colonel_(United_Kingdom) "Lieutenant colonel (United Kingdom)") [Archibald Campbell](https://en.wikipedia.org/wiki/Archibald_Campbell_(British_Army_officer,_born_1739) "Archibald Campbell (British Army officer, born 1739)") defeat American forces under [Major General](https://en.wikipedia.org/wiki/Major_general_(United_States) "Major general (United States)") [Robert Howe](https://en.wikipedia.org/wiki/Robert_Howe_(Continental_Army_officer) "Robert Howe (Continental Army officer)") and [capture](https://en.wikipedia.org/wiki/Capture_of_Savannah "Capture of Savannah") the port city of [Savannah, Georgia](https://en.wikipedia.org/wiki/Savannah,_Georgia "Savannah, Georgia").
 
-## Year - 1768
- King [Taksin](https://en.wikipedia.org/wiki/Taksin "Taksin")'s coronation achieved through conquest as a king of [Thailand](https://en.wikipedia.org/wiki/Thailand "Thailand") and established [Thonburi](https://en.wikipedia.org/wiki/Thonburi "Thonburi") as a capital.
+## Year - 1607
+ According to [John Smith](https://en.wikipedia.org/wiki/John_Smith_(explorer) "John Smith (explorer)"), [Pocahontas](https://en.wikipedia.org/wiki/Pocahontas "Pocahontas"), daughter of [Powhatan](https://en.wikipedia.org/wiki/Powhatan_Confederacy "Powhatan Confederacy") leader [Wahunsenacawh](https://en.wikipedia.org/wiki/Powhatan_(Native_American_leader) "Powhatan (Native American leader)"), successfully pleads for his life after tribal leaders attempt to execute him.
 
-## Year - 1688
- [William III of Orange](https://en.wikipedia.org/wiki/William_III_of_England "William III of England") enters London with a Dutch army during the [1688 invasion of England.](https://en.wikipedia.org/wiki/1688_invasion_of_England "1688 invasion of England")
+## Year - 1503
+ The [Battle of Garigliano](https://en.wikipedia.org/wiki/Battle_of_Garigliano_(1503) "Battle of Garigliano (1503)") was fought between a Spanish army under [Gonzalo Fernández de Córdoba](https://en.wikipedia.org/wiki/Gonzalo_Fern%C3%A1ndez_de_C%C3%B3rdoba "Gonzalo Fernández de Córdoba") and a French army commanded by [Ludovico II, Marquess of Saluzzo](https://en.wikipedia.org/wiki/Ludovico_II,_Marquess_of_Saluzzo "Ludovico II, Marquess of Saluzzo").
 
-## Year - 1659
- The [Marathas](https://en.wikipedia.org/wiki/Maratha_Confederacy "Maratha Confederacy") defeat the [Adilshahi](https://en.wikipedia.org/wiki/Adil_Shahi_dynasty "Adil Shahi dynasty") forces in the [Battle of Kolhapur](https://en.wikipedia.org/wiki/Battle_of_Kolhapur "Battle of Kolhapur").
-
-## Year - 1308
- The reign of [Emperor Hanazono](https://en.wikipedia.org/wiki/Emperor_Hanazono "Emperor Hanazono") of Japan begins.
-
-## Year - 1065
- [Edward the Confessor](https://en.wikipedia.org/wiki/Edward_the_Confessor "Edward the Confessor")'s [Romanesque](https://en.wikipedia.org/wiki/Romanesque_architecture "Romanesque architecture") monastic church at [Westminster Abbey](https://en.wikipedia.org/wiki/Westminster_Abbey "Westminster Abbey") is [consecrated](https://en.wikipedia.org/wiki/Consecration "Consecration").
-
-## Year - 893
-An earthquake [destroys](https://en.wikipedia.org/wiki/893_Dvin_earthquake "893 Dvin earthquake") the city of [Dvin](https://en.wikipedia.org/wiki/Dvin_(ancient_city) "Dvin (ancient city)"), [Armenia](https://en.wikipedia.org/wiki/Armenia "Armenia").
-
-## Year - 484
-[Alaric II](https://en.wikipedia.org/wiki/Alaric_II "Alaric II") succeeds his father [Euric](https://en.wikipedia.org/wiki/Euric "Euric") and becomes king of the [Visigoths](https://en.wikipedia.org/wiki/Visigoths "Visigoths"). He establishes his capital at [Aire-sur-l'Adour](https://en.wikipedia.org/wiki/Aire-sur-l'Adour "Aire-sur-l'Adour") (Southern [Gaul](https://en.wikipedia.org/wiki/Gaul "Gaul")).
-
-## Year - 457
-[Majorian](https://en.wikipedia.org/wiki/Majorian "Majorian") is acclaimed as [Western Roman emperor](https://en.wikipedia.org/wiki/Western_Roman_Empire "Western Roman Empire").
-
-## Year - 418
-A papal election begins, resulting in the election of [Pope Boniface I](https://en.wikipedia.org/wiki/Pope_Boniface_I "Pope Boniface I").
+## Year - 1170
+ [Thomas Becket](https://en.wikipedia.org/wiki/Thomas_Becket "Thomas Becket"), [Archbishop of Canterbury](https://en.wikipedia.org/wiki/Archbishop_of_Canterbury "Archbishop of Canterbury"), is assassinated inside [Canterbury Cathedral](https://en.wikipedia.org/wiki/Canterbury_Cathedral "Canterbury Cathedral") by followers of [King Henry II](https://en.wikipedia.org/wiki/Henry_II_of_England "Henry II of England"); he subsequently becomes a saint and martyr in the [Anglican Communion](https://en.wikipedia.org/wiki/Anglican_Communion "Anglican Communion") and the [Catholic Church](https://en.wikipedia.org/wiki/Catholic_Church "Catholic Church").
 
 <br />
 
-> _Last Updated: 12/28/2026, 11:54:50 PM (in GMT)_
+> _Last Updated: 12/29/2026, 9:53:51 AM (in GMT)_
